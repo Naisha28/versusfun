@@ -1,0 +1,1794 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VersusFun — Free Party Games to Play with Friends Online</title>
+<meta name="description" content="VersusFun is a free collection of nine short multiplayer games: trivia, word, memory, reflex and arcade games and classic duels. Play online or on one screen.">
+<meta name="theme-color" content="#0e1110">
+<meta property="og:type" content="website">
+<meta property="og:title" content="VersusFun — Free Party Games to Play with Friends Online">
+<meta property="og:description" content="Nine short multiplayer games for friends: play online with a room code or on one shared screen. No sign-up, no download.">
+<link rel="canonical" href="https://versusfun.in/">
+<meta property="og:site_name" content="VersusFun">
+<meta property="og:url" content="https://versusfun.in/">
+<meta property="og:image" content="https://versusfun.in/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="VersusFun: nine short multiplayer party games">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="VersusFun — Free Party Games to Play with Friends Online">
+<meta name="twitter:description" content="Nine short multiplayer games for friends: play online with a room code or on one shared screen. No sign-up, no download.">
+<meta name="twitter:image" content="https://versusfun.in/assets/og.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"VersusFun","url":"https://versusfun.in/","description":"Free online party games to play with friends: trivia, rock paper scissors, memory match and more."}</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23b8f34a'/%3E%3Cpath d='M36 8 16 36h14l-2 20 20-28H34z' fill='%23111'/%3E%3C/svg%3E">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4831336828552761"
+     crossorigin="anonymous"></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BY8PJK2JRQ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-BY8PJK2JRQ');
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0e1110;--panel:#171b19;--line:#2a312d;--text:#f3f5ef;--mute:#8d978f;--lime:#b8f34a;--green:#1f3a2c;--maroon:#3a1d1f;--purple:#2b2347;--pink:#ff7aa8;--yellow:#ffd84a}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--text);font-family:'Space Grotesk',system-ui,sans-serif;min-height:100vh;overflow-x:hidden}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+input{font:inherit}
+.mono{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0;border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:22px;color:var(--text);text-decoration:none}
+.logo i{width:30px;height:30px;border-radius:9px;background:var(--lime);color:#111;display:grid;place-items:center;font-style:normal;font-size:16px}
+.navlinks{display:flex;gap:22px;font-size:14px;color:var(--mute);align-items:center}
+.navlinks a,.navlinks button{color:var(--mute);text-decoration:none;padding:6px 0;border-bottom:2px solid transparent}.navlinks a:hover,.navlinks button:hover{color:var(--text)}
+.navlinks .on{color:var(--text);border-bottom:2px solid var(--lime)}
+.pill{border:1px solid var(--line);border-radius:999px;padding:9px 18px;font-size:14px;transition:.15s}
+.pill:hover{border-color:var(--lime);color:var(--lime)}
+.btn{background:var(--lime);color:#111;font-weight:700;border-radius:14px;padding:15px 26px;font-size:16px;transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 6px 0 #6f9a1e}
+.btn:disabled{opacity:.35;pointer-events:none}
+.btn.ghost{background:none;color:var(--text);border:1px solid var(--line)}
+.btn.ghost:hover{box-shadow:none;border-color:var(--lime)}
+/* hero */
+.hero{display:flex;justify-content:space-between;align-items:center;padding:56px 0 30px;gap:30px;flex-wrap:wrap}
+h1{font-size:clamp(48px,9vw,96px);line-height:.95;letter-spacing:-.04em;margin:14px 0 18px}
+h1 em{font-style:normal;color:var(--lime)}
+h1 sup{color:var(--lime);font-size:.5em}
+.note{background:var(--yellow);color:#222;width:190px;padding:20px;border-radius:6px;transform:rotate(7deg);box-shadow:0 14px 30px #0008;font-weight:700;font-size:22px;line-height:1.1;position:relative}
+.note small{display:block;font:500 10px 'JetBrains Mono';letter-spacing:.1em;margin-bottom:6px;text-transform:uppercase}
+.note::before{content:"";position:absolute;top:-10px;left:50%;width:50px;height:18px;background:#ffffff66;transform:translateX(-50%) rotate(-3deg)}
+.sec{display:flex;justify-content:space-between;align-items:end;margin:40px 0 18px}
+.sec h2{font-size:34px;letter-spacing:-.02em}
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{border:1px solid var(--line);border-radius:22px;overflow:hidden;text-align:left;transition:.18s;position:relative;display:block}
+.card:hover{transform:translateY(-4px)}
+.card.sel{border-color:var(--lime);box-shadow:0 0 0 2px #b8f34a44}
+.card .art{height:170px;display:grid;place-items:center;font-size:84px;position:relative}
+.card .art b{position:absolute;top:12px;left:12px;font:500 10px 'JetBrains Mono';letter-spacing:.1em;background:#0007;padding:5px 9px;border-radius:99px}
+.card .art span{filter:drop-shadow(0 10px 14px #0007);display:inline-block;transition:.3s}
+.card:hover .art span{transform:rotate(-8deg) scale(1.1)}
+.card .body{padding:18px;background:#0c0f0dcc}
+.card h3{font-size:22px;margin:6px 0}
+.card p{color:var(--mute);font-size:14px;line-height:1.4;min-height:40px}
+.card .meta{display:flex;gap:18px;margin-top:14px}
+.tick{position:absolute;top:12px;right:12px;width:28px;height:28px;border-radius:50%;background:var(--lime);color:#111;display:none;place-items:center;font-weight:700}
+.card.sel .tick{display:grid}
+.g-trivia .art{background:var(--green)}.g-rps .art{background:var(--maroon)}.g-word .art{background:var(--purple)}.g-react .art{background:#3a2a12}.g-memory .art{background:#12343a}.g-shoot .art{background:#3a1d2b}.g-whack .art{background:#2f2a14}.g-math .art{background:#14303a}.g-ttt .art{background:#2a1f3a}
+.arena{position:relative;height:340px;border-radius:18px;background:radial-gradient(circle at 50% 30%,#22302a,#0e1110);border:1px solid var(--line);overflow:hidden;cursor:crosshair;user-select:none;touch-action:manipulation}
+.tgt{position:absolute;width:64px;height:64px;margin:-32px 0 0 -32px;font-size:46px;display:grid;place-items:center;cursor:crosshair;touch-action:manipulation;filter:drop-shadow(0 6px 8px #0008)}
+.holes{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:380px;margin:0 auto;user-select:none;touch-action:manipulation}
+.hole{aspect-ratio:1;border-radius:50%;background:#0a0d0b;border:1px solid var(--line);font-size:56px;display:grid;place-items:center;box-shadow:inset 0 8px 16px #000a}
+button.hole{cursor:pointer}
+.ttt{display:grid;grid-template-columns:repeat(3,96px);gap:8px;justify-content:center;margin:18px 0}
+.ttt button{width:96px;height:96px;border-radius:16px;background:#0e1110;border:1px solid var(--line);font-size:52px;transition:.12s}
+.ttt button:hover:not(:disabled){border-color:var(--lime)}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-top:28px}
+.rules .panel h3{font-size:22px;margin:4px 0 12px}
+.rules ol{padding-left:0;list-style:none;display:grid;gap:12px;counter-reset:r}
+.rules li{counter-increment:r;display:flex;gap:12px;color:var(--text);line-height:1.4}
+.rules li::before{content:counter(r);flex:none;width:26px;height:26px;border-radius:50%;background:var(--lime);color:#111;font:700 13px 'JetBrains Mono';display:grid;place-items:center}
+.reactpad{border-radius:22px;min-height:300px;display:grid;place-items:center;font-size:34px;font-weight:700;cursor:pointer;user-select:none;margin:18px 0}
+.reactpad.wait{background:#5a1d1d}.reactpad.go{background:#1f8a2f}
+.mem{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:420px;margin:0 auto}
+.mem button{aspect-ratio:1;border-radius:14px;background:#1f2a24;border:1px solid var(--line);font-size:inherit;transition:.2s}
+.mem button.up{background:#2b2347;transform:rotateY(0)}.mem button.done{background:#1d4a1d;border-color:var(--lime);cursor:default}
+/* gang */
+.gang{border:1px solid var(--line);border-radius:22px;padding:26px;display:flex;gap:30px;flex-wrap:wrap;align-items:center;justify-content:space-between;background:var(--panel)}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:14px;padding:4px;margin-bottom:14px}
+.seg button{padding:10px 18px;border-radius:10px;font-size:15px;color:var(--mute)}
+.seg button.on{background:var(--lime);color:#111;font-weight:700}
+.avs{display:flex}.avs span{width:46px;height:46px;border-radius:50%;background:#26302a;border:3px solid var(--panel);margin-left:-10px;display:grid;place-items:center;font-size:24px}
+footer{padding:50px 0;color:var(--mute);font-size:13px;text-align:center;display:grid;gap:14px}
+.flinks{display:flex;gap:6px 18px;flex-wrap:wrap;justify-content:center}.flinks a{color:var(--mute);text-decoration:none}.flinks a:hover{color:var(--lime)}
+/* accessibility + static content */
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--lime);color:#111;padding:10px 16px;border-radius:10px;z-index:20;font-weight:700}.skip:focus{left:8px}
+body.in-app .home-only{display:none}
+.hero-static{padding:44px 0 6px}
+.hero-static h1{font-size:clamp(40px,8vw,84px)}
+.h1sub{display:block;font-size:clamp(18px,2.6vw,26px);letter-spacing:-.01em;line-height:1.3;font-weight:500;color:var(--text);margin-top:16px;max-width:760px}
+.lede{color:#c9d1ca;max-width:780px;line-height:1.65;margin:0 0 14px;font-size:17px}
+.lede a,.dir p a,.dir td a,.dir summary+p a{color:var(--lime)}
+.dir{border-top:1px solid var(--line);margin-top:42px;padding:34px 0 8px;color:#d5dbd4;line-height:1.6}
+.dir h2{font-size:30px;margin:0 0 10px;letter-spacing:-.02em}
+.dir h3{font-size:20px;margin:28px 0 8px}
+.dir h3.cat span{font-size:14px;color:var(--mute);font-weight:400;margin-left:8px}
+.dir h4{font-size:18px;margin:6px 0 6px}
+.dir p{color:#b5beb7;max-width:780px;margin:0 0 12px}
+.guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin:14px 0 8px}
+.guide-grid article{border:1px solid var(--line);border-radius:16px;padding:16px 18px;background:var(--panel)}
+.guide-grid article h4 a{color:var(--text);text-decoration:none}.guide-grid article h4 a:hover{color:var(--lime)}
+.guide-grid .links{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0 0;font-weight:700;font-size:14px}.guide-grid .links a{color:var(--lime);text-decoration:none}.guide-grid .links a:hover{text-decoration:underline}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px}
+.dir table{border-collapse:collapse;width:100%;min-width:560px;font-size:15px}.dir th,.dir td{padding:12px 16px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}.dir thead th{color:var(--mute);font:500 11px 'JetBrains Mono';letter-spacing:.08em;text-transform:uppercase}.dir tbody th{font-weight:700;color:var(--text)}.dir tbody tr:last-child>*{border-bottom:0}
+details{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0;background:var(--panel);max-width:820px}details summary{cursor:pointer;font-weight:700}details p{margin:10px 0 0}
+/* screens */
+.stage{padding:34px 0 60px;max-width:760px;margin:0 auto}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:26px}
+.row{display:flex;align-items:center;gap:12px}
+.plist{display:grid;gap:10px;margin:18px 0}
+.pl{display:flex;align-items:center;gap:12px;background:#0e1110;border:1px solid var(--line);border-radius:14px;padding:10px 14px}
+.pl .av{font-size:26px}
+.pl input{flex:1;background:none;border:0;color:var(--text);font-size:17px;outline:none;min-width:0}
+.pl .x{color:var(--mute);font-size:20px}
+.code{font:700 44px 'JetBrains Mono';letter-spacing:.2em;color:var(--lime)}
+.score{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.score div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:8px 12px;font-size:14px;display:flex;gap:8px;align-items:center}
+.score div.turn{border-color:var(--lime);background:#1b2a14}
+.score b{color:var(--lime);font-family:'JetBrains Mono'}
+.q{font-size:clamp(24px,4vw,34px);line-height:1.15;letter-spacing:-.02em;margin:10px 0 22px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:700px){.opts{grid-template-columns:1fr}nav{flex-wrap:wrap;gap:10px 14px}.navlinks{order:3;width:100%;gap:18px;overflow-x:auto}}
+.opt{background:#0e1110;border:1px solid var(--line);border-radius:14px;padding:18px;text-align:left;font-size:17px;transition:.12s}
+.opt:hover:not(:disabled){border-color:var(--lime);transform:translateY(-2px)}
+.opt.ok{background:#1d4a1d;border-color:var(--lime)}.opt.bad{background:#4a1d1d;border-color:#ff5a5a}
+.bar{height:6px;background:var(--line);border-radius:9px;overflow:hidden;margin-bottom:6px}
+.bar i{display:block;height:100%;background:var(--lime);animation:shrink linear forwards}
+@keyframes shrink{from{width:100%}to{width:0}}
+.center{text-align:center}
+.big{font-size:90px;line-height:1;margin:14px 0}
+.rpsrow{display:flex;gap:14px;justify-content:center;margin:20px 0;flex-wrap:wrap}
+.rpsbtn{font-size:64px;width:120px;height:120px;border-radius:24px;background:#0e1110;border:1px solid var(--line);transition:.15s}
+.rpsbtn:hover{transform:translateY(-6px) rotate(-4deg);border-color:var(--lime)}
+.vs{display:flex;justify-content:center;align-items:center;gap:30px;font-size:80px;margin:20px 0}
+.vs small{display:block;font-size:14px;color:var(--mute);text-align:center}
+.word{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:22px 0}
+.word span{width:46px;height:58px;border-bottom:3px solid var(--lime);display:grid;place-items:center;font:700 32px 'JetBrains Mono';text-transform:uppercase}
+.keys{display:flex;flex-wrap:wrap;gap:7px;justify-content:center}
+.keys button{width:42px;height:46px;border-radius:10px;background:#0e1110;border:1px solid var(--line);text-transform:uppercase;font-weight:700}
+.keys button:hover:not(:disabled){border-color:var(--lime)}
+.keys button:disabled{opacity:.3}.keys button.hit{background:#1d4a1d;opacity:1}.keys button.miss{background:#4a1d1d;opacity:1}
+.hearts{letter-spacing:4px}
+.rank{display:grid;gap:10px;margin:20px 0}
+.rank .pl:first-child{border-color:var(--yellow);background:#2a2510}
+.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:var(--lime);color:#111;font-weight:700;padding:12px 20px;border-radius:12px;z-index:9}
+.pop{animation:pop .35s}@keyframes pop{from{transform:scale(.7);opacity:0}to{transform:none;opacity:1}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+  <header>
+  <nav aria-label="Main">
+    <a class="logo" href="/" onclick="go('home');return false"><i aria-hidden="true">⚡</i>VersusFun</a>
+    <div class="navlinks">
+      <button type="button" id="nav-play" onclick="go('home')">Let's play</button>
+      <button type="button" id="nav-how" onclick="go('how')">How to play</button>
+      <button type="button" id="nav-lb" onclick="go('lb')">Leaderboard</button>
+      <a href="/about.html">About</a>
+    </div>
+    <button type="button" class="pill" onclick="joinRoom()">Join a room ↗</button>
+  </nav>
+  </header>
+  <main id="main">
+  <section class="home-only hero-static" aria-labelledby="page-title">
+    <p class="mono">● Free multiplayer party games · no sign-up</p>
+    <h1 id="page-title">Good friends. Bad <em>losers</em>.<span class="h1sub">Free party games to play with friends online or on one screen.</span></h1>
+    <p class="lede">VersusFun is a small collection of nine short competitive games: trivia, word guessing, memory, reflex tests, arcade aiming and two classic duels. Every game takes between one and six minutes, works on a phone or a laptop, and needs no account. Create an online room and send the four-letter code to friends in other places, or pass a single device around the room. If you have fewer players than a game needs, you can add computer-controlled bots to fill the lobby.</p>
+    <p class="lede">Each game has its own guide with the exact rules, scoring formula, worked examples, strategy tips, an FAQ and troubleshooting. Read the <a href="/about.html">About page</a> to see how the games are made, how online rooms work and how to report a bug or suggest a game.</p>
+  </section>
+  <div id="view"></div>
+  <noscript><p style="padding:20px 0">The interactive games need JavaScript. The guides below and on each game page work without it.</p></noscript>
+
+  <section class="home-only dir" aria-labelledby="dir-title">
+    <h2 id="dir-title">All nine games, by type</h2>
+    <p class="lede">Not sure what to play? Pick the type of evening you want. Every card links to a full guide; the “Play now” link opens the game ready to set up.</p>
+
+    <h3 class="cat">Brain games <span>knowledge, words, memory and arithmetic</span></h3>
+    <div class="guide-grid">
+      <article><div class="mono">2–8 players · 4–6 min</div><h4><a href="/trivia/">Trivia Showdown</a></h4><p>Ten general-knowledge questions per game, drawn from a bank of more than 500 covering science, geography, sport, India and everyday culture. Faster correct answers earn up to double points, so confidence matters as much as knowledge.</p><p class="links"><a href="/trivia/">Read the guide</a><a href="/?game=trivia">Play now →</a></p></article>
+      <article><div class="mono">2–8 players · 3–5 min</div><h4><a href="/secret-word/">Secret Word</a></h4><p>A hangman-style race built on a short clue. Every correct letter keeps your turn and scores 10 points per occurrence; a miss hands the turn on. Five words per game, drawn from more than 280.</p><p class="links"><a href="/secret-word/">Read the guide</a><a href="/?game=word">Play now →</a></p></article>
+      <article><div class="mono">2–8 players · 2–4 min</div><h4><a href="/memory-match/">Memory Match</a></h4><p>Flip two cards, find a pair, keep your turn. The board grows from 16 cards for two players to 48 for eight, so a big group plays a bigger puzzle.</p><p class="links"><a href="/memory-match/">Read the guide</a><a href="/?game=memory">Play now →</a></p></article>
+      <article><div class="mono">2–8 players · 3–5 min</div><h4><a href="/math-blitz/">Math Blitz</a></h4><p>Five mental-arithmetic questions with ten seconds each: two-digit addition, subtraction and times-table multiplication up to 12 × 12. Speed bonuses reward quick, accurate sums.</p><p class="links"><a href="/math-blitz/">Read the guide</a><a href="/?game=math">Play now →</a></p></article>
+    </div>
+
+    <h3 class="cat">Reflex and arcade games <span>fast hands, short rounds</span></h3>
+    <div class="guide-grid">
+      <article><div class="mono">2–8 players · 2–3 min</div><h4><a href="/reaction-rush/">Reaction Rush</a></h4><p>Wait for the pad to turn green, then tap. You earn 1,000 minus your reaction time in milliseconds, over five rounds. Tap early and the round scores zero.</p><p class="links"><a href="/reaction-rush/">Read the guide</a><a href="/?game=react">Play now →</a></p></article>
+      <article><div class="mono">2–8 players · 2–4 min</div><h4><a href="/target-shoot/">Target Shoot</a></h4><p>Fifteen seconds to pop targets (+10) and stars (+30) while avoiding bombs (−15). Up to four symbols are on screen at once, so the real skill is choosing what not to tap.</p><p class="links"><a href="/target-shoot/">Read the guide</a><a href="/?game=shoot">Play now →</a></p></article>
+      <article><div class="mono">2–8 players · 2–4 min</div><h4><a href="/whack-a-mole/">Whack-a-Mole</a></h4><p>Twenty seconds on a nine-hole board with only two animals live at a time. Moles score 10, the rare golden dragon 30, and bees cost 15.</p><p class="links"><a href="/whack-a-mole/">Read the guide</a><a href="/?game=whack">Play now →</a></p></article>
+    </div>
+
+    <h3 class="cat">Classic duels <span>exactly two players</span></h3>
+    <div class="guide-grid">
+      <article><div class="mono">2 players · 1–2 min</div><h4><a href="/rock-paper-scissors/">Rock, Paper, Scissors</a></h4><p>Five simultaneous, secret rounds. Nothing to learn, plenty to bluff, and the whole match is over in about a minute.</p><p class="links"><a href="/rock-paper-scissors/">Read the guide</a><a href="/?game=rps">Play now →</a></p></article>
+      <article><div class="mono">2 players · 2 min</div><h4><a href="/tic-tac-toe/">Tic-Tac-Toe</a></h4><p>Three rounds on the 3×3 grid with the starting player alternating each round, which turns a solved game into a short match with a winner.</p><p class="links"><a href="/tic-tac-toe/">Read the guide</a><a href="/?game=ttt">Play now →</a></p></article>
+    </div>
+
+    <h3 class="cat">Which game fits your group?</h3>
+    <div class="tablewrap"><table>
+      <thead><tr><th scope="col">Situation</th><th scope="col">Good choices</th><th scope="col">Why</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Two people, two minutes</th><td><a href="/rock-paper-scissors/">Rock, Paper, Scissors</a>, <a href="/tic-tac-toe/">Tic-Tac-Toe</a></td><td>Built for exactly two players and finished in one to two minutes.</td></tr>
+        <tr><th scope="row">Group chat with people in different places</th><td><a href="/trivia/">Trivia Showdown</a>, <a href="/math-blitz/">Math Blitz</a>, <a href="/reaction-rush/">Reaction Rush</a></td><td>Online, everyone answers or taps at the same time on their own device, so nobody waits for a turn.</td></tr>
+        <tr><th scope="row">Everyone on one couch with one phone</th><td><a href="/memory-match/">Memory Match</a>, <a href="/secret-word/">Secret Word</a></td><td>Turn-based, so the device is passed naturally, and everyone watches the board.</td></tr>
+        <tr><th scope="row">Mixed ages or skill levels</th><td><a href="/memory-match/">Memory Match</a>, <a href="/whack-a-mole/">Whack-a-Mole</a></td><td>No reading or arithmetic is needed, and luck evens out quick rounds.</td></tr>
+        <tr><th scope="row">A competitive group that wants a rematch</th><td><a href="/target-shoot/">Target Shoot</a>, <a href="/reaction-rush/">Reaction Rush</a></td><td>Short, pure-skill scores that are easy to beat on the next attempt.</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section class="home-only dir" aria-labelledby="how-title">
+    <h2 id="how-title">How VersusFun works</h2>
+    <div class="guide-grid">
+      <article><h4>Online rooms</h4><p>The host creates a room and shares its four-letter code or invite link. Friends open the link or enter the code on their own device. Connections are peer-to-peer (WebRTC), so moves go directly between players; the host's device runs the room and closes it when the host leaves.</p></article>
+      <article><h4>One-screen play</h4><p>For people in the same place. Players enter nicknames, then pass one device between turns. Games that run at the same time online, such as Target Shoot, take separate turns on one screen so everyone gets a fair go.</p></article>
+      <article><h4>Bots</h4><p>Games need at least two players. Add bot friends to fill a lobby, or let the lobby add one automatically. Bots follow simple rules and are meant to keep a game moving, not to be unbeatable.</p></article>
+      <article><h4>Your data</h4><p>No account is required. Your nickname and personal best scores are stored in your own browser. Read the <a href="/privacy.html">Privacy Policy</a> for the details of analytics and advertising.</p></article>
+    </div>
+    <h3>Frequently asked questions</h3>
+    <details><summary>Is VersusFun free?</summary><p>Yes. All nine games are free to play. The site is supported by advertising, described in the Privacy Policy.</p></details>
+    <details><summary>Do I need to download or sign up for anything?</summary><p>No. The games run in a modern browser on phones, tablets and computers. You only choose a nickname, and you can leave it blank.</p></details>
+    <details><summary>How many people can play?</summary><p>Seven games support two to eight players. Rock, Paper, Scissors and Tic-Tac-Toe are strictly two-player. Each guide lists the exact range and how the game changes with group size.</p></details>
+    <details><summary>My friend cannot join my room. What should I check?</summary><p>Confirm the four-letter code, keep the host's tab open and in the foreground, and try Wi-Fi if mobile data fails. Some corporate or school networks block peer-to-peer connections. The <a href="/contact.html">contact page</a> has a fuller checklist.</p></details>
+    <details><summary>Are the games original?</summary><p>Yes. The nine games, their rules and their question and word lists are written for VersusFun. Online rooms use the open-source PeerJS library for connections. See <a href="/about.html">About</a>.</p></details>
+    <details><summary>I found a wrong answer or a bug.</summary><p>Please tell us. Send the game name, what happened and your device to <a href="mailto:versusfunhelp@gmail.com">versusfunhelp@gmail.com</a>. Corrections to questions and rules are reviewed and published.</p></details>
+  </section>
+  </main>
+  <footer>
+    <div class="flinks"><a href="/trivia/">Trivia</a><a href="/rock-paper-scissors/">Rock Paper Scissors</a><a href="/memory-match/">Memory Match</a><a href="/secret-word/">Secret Word</a><a href="/reaction-rush/">Reaction Rush</a><a href="/target-shoot/">Target Shoot</a><a href="/whack-a-mole/">Whack-a-Mole</a><a href="/math-blitz/">Math Blitz</a><a href="/tic-tac-toe/">Tic-Tac-Toe</a></div>
+    <div class="flinks"><a href="/about.html">About</a><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms</a><a href="/contact.html">Contact</a></div>
+    <div>© 2026 VersusFun. All rights reserved. · free party games · no sign-ups, no downloads</div>
+  </footer>
+</div>
+<script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js"></script>
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const rnd = a => a[Math.floor(Math.random() * a.length)];
+const shuffle = a => a.map(x => [Math.random(), x]).sort((x, y) => x[0] - y[0]).map(x => x[1]);
+const EMOJI = ['😎','👽','👻','🤠','🦊','🐸','🐙','🦄'];
+const BOTS = ['Mochi','Zed','Pixel','Juno','Biscuit','Nova','Ziggy'];
+const GAMES = {
+  trivia:{name:'Trivia Showdown',kicker:'Big brains. Bigger egos.',tag:'Crowd favorite',blurb:'Quick questions. Quick thinking. Questionable confidence.',min:2,max:8,players:'2–8 players',time:'4–6 min',art:'🧠'},
+  rps:{name:'Rock, Paper, Scissors',kicker:'No skill. All mind games.',tag:'Instant classic',blurb:'The classic friendship settler. Make your move.',min:2,max:2,players:'2 players',time:'1–2 min',art:'✋'},
+  word:{name:'Secret Word',kicker:'A little clue. A lot of chaos.',tag:'Word on the street',blurb:'Guess the letters. Steal the points. Get the last word.',min:2,max:8,players:'2–8 players',time:'3–5 min',art:'🔤'},
+  react:{name:'Reaction Rush',kicker:'Fast thumbs. Faster excuses.',tag:'Lightning fast',blurb:'Wait for green. Tap like your pride depends on it.',min:2,max:8,players:'2–8 players',time:'2–3 min',art:'⚡'},
+  memory:{name:'Memory Match',kicker:'Remember everything. Forgive nothing.',tag:'Brain snack',blurb:'Flip cards, find pairs, and quietly judge everyone\'s memory.',min:2,max:8,players:'2–8 players',time:'2–4 min',art:'🃏'},
+  shoot:{name:'Target Shoot',kicker:'Aim true. Brag louder.',tag:'Sharpshooter',blurb:'Pop targets, grab stars, dodge bombs. Fifteen seconds of pure aim.',min:2,max:8,players:'2–8 players',time:'2–4 min',art:'🎯'},
+  whack:{name:'Whack-a-Mole',kicker:'Fast hands. Zero mercy.',tag:'Arcade hit',blurb:'Smash the moles, skip the bees, chase the golden dragon.',min:2,max:8,players:'2–8 players',time:'2–4 min',art:'🔨'},
+  math:{name:'Math Blitz',kicker:'Mental maths. Mental breakdowns.',tag:'Number cruncher',blurb:'Quick sums, short fuses. Ten seconds a question.',min:2,max:8,players:'2–8 players',time:'3–5 min',art:'🧮'},
+  ttt:{name:'Tic-Tac-Toe',kicker:'Old school. New grudges.',tag:'Classic',blurb:'Three rounds on the grid. Simple rules, personal stakes.',min:2,max:2,players:'2 players',time:'2 min',art:'❌'}
+};
+const QUIZ = [
+  ['Which planet has the most moons (as of 2025)?',['Jupiter','Saturn','Uranus','Neptune'],1],
+  ['How many hearts does an octopus have?',['1','2','3','8'],2],
+  ['What is the capital of Australia?',['Sydney','Melbourne','Canberra','Perth'],2],
+  ['Which element has the symbol "Au"?',['Silver','Gold','Argon','Aluminium'],1],
+  ['In which sport would you perform a "slam dunk"?',['Volleyball','Tennis','Basketball','Golf'],2],
+  ['What is the largest ocean on Earth?',['Atlantic','Indian','Arctic','Pacific'],3],
+  ['How many sides does a hexagon have?',['5','6','7','8'],1],
+  ['Which animal is known as the "ship of the desert"?',['Horse','Camel','Elephant','Donkey'],1],
+  ['Who painted the Mona Lisa?',['Van Gogh','Picasso','Da Vinci','Monet'],2],
+  ['What gas do plants absorb from the air?',['Oxygen','Nitrogen','Carbon dioxide','Helium'],2],
+  ['Which is the fastest land animal?',['Lion','Cheetah','Horse','Leopard'],1],
+  ['What is the smallest prime number?',['0','1','2','3'],2],
+  ['Which country gave us pizza?',['France','Italy','Greece','Spain'],1],
+  ['How many continents are there?',['5','6','7','8'],2],
+  ['Which planet is known as the Red Planet?',['Venus','Mars','Mercury','Saturn'],1],
+  ['What is the chemical formula of water?',['HO','H2O','O2','CO2'],1],
+  ['What is the capital of Japan?',['Osaka','Kyoto','Tokyo','Nagoya'],2],
+  ['Who wrote the play "Romeo and Juliet"?',['Dickens','Shakespeare','Austen','Tolstoy'],1],
+  ['How many players are in a football (soccer) team on the pitch?',['9','10','11','12'],2],
+  ['What is the hardest natural substance?',['Gold','Iron','Diamond','Quartz'],2],
+  ['Which planet is closest to the Sun?',['Venus','Mercury','Earth','Mars'],1],
+  ['How many days are in a leap year?',['364','365','366','367'],2],
+  ['Which organ pumps blood around the body?',['Liver','Lungs','Heart','Kidney'],2],
+  ['What is the capital of India?',['Mumbai','New Delhi','Kolkata','Chennai'],1],
+  ['Which bird is the national bird of India?',['Sparrow','Peacock','Parrot','Eagle'],1],
+  ['Who is known as the Father of the Nation in India?',['Nehru','Patel','Mahatma Gandhi','Bose'],2],
+  ['What is the largest planet in our solar system?',['Saturn','Jupiter','Neptune','Earth'],1],
+  ['Which language has the most native speakers?',['English','Spanish','Mandarin Chinese','Hindi'],2],
+  ['How many strings does a standard guitar have?',['4','5','6','7'],2],
+  ['In which ocean are the Maldives?',['Atlantic','Indian','Pacific','Arctic'],1],
+  ['At what temperature does water freeze, in Celsius?',['-10','0','10','32'],1],
+  ['Who invented the telephone?',['Edison','Tesla','Alexander Graham Bell','Marconi'],2],
+  ['What is the largest mammal?',['African elephant','Blue whale','Giraffe','Hippo'],1],
+  ['Which country is the Eiffel Tower in?',['Italy','France','Spain','Germany'],1],
+  ['How many colours are in a rainbow?',['5','6','7','8'],2],
+  ['What is the square root of 144?',['10','11','12','14'],2],
+  ['Which metal is liquid at room temperature?',['Lead','Mercury','Tin','Zinc'],1],
+  ['Which sport is played at Wimbledon?',['Cricket','Golf','Tennis','Badminton'],2],
+  ['Who was the first person to walk on the Moon?',['Buzz Aldrin','Yuri Gagarin','Neil Armstrong','Michael Collins'],2],
+  ['What is the capital of Canada?',['Toronto','Ottawa','Vancouver','Montreal'],1],
+  ['Which vitamin do we get from sunlight?',['A','B12','C','D'],3],
+  ['How many bones does an adult human have?',['186','206','226','256'],1],
+  ['Which planet is most famous for its rings?',['Jupiter','Saturn','Mars','Venus'],1],
+  ['What is the currency of Japan?',['Yuan','Won','Yen','Baht'],2],
+  ['Which is the tallest mountain above sea level?',['K2','Kangchenjunga','Mount Everest','Lhotse'],2],
+  ['What sweet food do bees make?',['Jam','Honey','Syrup','Sugar'],1],
+  ['Which gas do humans need to breathe in?',['Nitrogen','Oxygen','Hydrogen','Helium'],1],
+  ['In cricket, how many runs is a "six"?',['4','5','6','8'],2],
+  ['Which country is the Taj Mahal in?',['Pakistan','India','Nepal','Bangladesh'],1],
+  ['What is the largest desert in the world?',['Sahara','Gobi','Antarctic','Arabian'],2],
+  ['How many minutes are in a day?',['1200','1440','1600','2400'],1],
+  ['What is the largest living bird?',['Emu','Ostrich','Albatross','Penguin'],1],
+  ['Who painted "The Starry Night"?',['Monet','Van Gogh','Picasso','Dali'],1],
+  ['What is the main language spoken in Brazil?',['Spanish','Portuguese','English','French'],1],
+  ['Which force keeps us on the ground?',['Magnetism','Gravity','Friction','Inertia'],1],
+  ['Which fruit is said to keep the doctor away?',['Banana','Apple','Orange','Grape'],1],
+  ['How many letters are in the English alphabet?',['24','25','26','27'],2],
+  ['What is the capital of Telangana?',['Warangal','Hyderabad','Vijayawada','Karimnagar'],1],
+  ['Which Indian city is known as the Pink City?',['Jodhpur','Jaipur','Udaipur','Agra'],1],
+  ['At what temperature does water boil at sea level, in Celsius?',['90','100','110','120'],1],
+  ['Which instrument has black and white keys?',['Violin','Piano','Flute','Drum'],1],
+  ['Which is the largest country by area?',['China','Canada','Russia','USA'],2],
+  ['Which gas is most abundant in Earth\'s atmosphere?',['Oxygen','Nitrogen','Carbon dioxide','Argon'],1],
+  ['How many players are on court for one basketball team?',['4','5','6','7'],1],
+  ['What is the approximate value of pi?',['2.14','3.14','4.13','3.41'],1],
+  ['What is the study of living things called?',['Geology','Biology','Chemistry','Physics'],1],
+  ['Which country hosted the Summer Olympics held in 2021?',['China','Japan','Brazil','UK'],1],
+  ['What is the largest organ of the human body?',['Liver','Skin','Brain','Lungs'],1],
+  ['Which part of a plant makes food by photosynthesis?',['Root','Leaf','Stem','Seed'],1],
+  ['Who is said to have discovered gravity after an apple fell?',['Einstein','Newton','Galileo','Darwin'],1],
+  ['Which country is called the Land of the Rising Sun?',['China','Japan','Thailand','Korea'],1],
+  ['How many zeros are in one million?',['5','6','7','8'],1],
+  ['Which sea creature has eight arms and a bulbous head?',['Jellyfish','Octopus','Starfish','Crab'],1],
+  ['Which is the smallest ocean?',['Arctic','Indian','Southern','Atlantic'],0],
+  ['What is a baby kangaroo called?',['Cub','Joey','Pup','Kit'],1],
+  ['In which year did India gain independence?',['1945','1947','1950','1952'],1],
+  ['Which planet is the hottest in our solar system?',['Mercury','Venus','Mars','Jupiter'],1],
+  ['Which element has the symbol "H"?',['Helium','Hydrogen','Hafnium','Holmium'],1],
+  ['Which month has the fewest days?',['January','February','April','June'],1],
+  ['Which two colours mix to make green?',['Red and blue','Blue and yellow','Red and yellow','Blue and white'],1],
+  ['How many sides does an octagon have?',['6','7','8','9'],2],
+  ['Which planet has the shortest day?',['Earth','Jupiter','Mars','Venus'],1],
+  ['What is the capital of Egypt?',['Cairo','Alexandria','Giza','Luxor'],0],
+  ['Which blood type is the universal donor?',['A+','AB+','O-','B-'],2],
+  ['How many strings does a violin have?',['3','4','5','6'],1],
+  ['Which ocean is the deepest?',['Atlantic','Indian','Pacific','Arctic'],2],
+  ['What is the capital of Brazil?',['Rio de Janeiro','Brasília','São Paulo','Salvador'],1],
+  ['Which gas makes balloons float?',['Helium','Oxygen','Nitrogen','Methane'],0],
+  ['Who wrote "Harry Potter"?',['J.R.R. Tolkien','J.K. Rowling','Roald Dahl','C.S. Lewis'],1],
+  ['What is the longest river in the world (commonly cited)?',['Amazon','Yangtze','Nile','Mississippi'],2],
+  ['How many players are on a cricket team on the field?',['9','10','11','12'],2],
+  ['Which planet is known for the Great Red Spot?',['Mars','Jupiter','Saturn','Neptune'],1],
+  ['What is the capital of Germany?',['Munich','Berlin','Hamburg','Frankfurt'],1],
+  ['Which animal is the tallest in the world?',['Elephant','Giraffe','Ostrich','Camel'],1],
+  ['What do you call a group of lions?',['Pack','Herd','Pride','Flock'],2],
+  ['Which sense does the nose give us?',['Taste','Touch','Smell','Hearing'],2],
+  ['How many sides does a pentagon have?',['4','5','6','7'],1],
+  ['Which element has the atomic number 1?',['Helium','Hydrogen','Lithium','Carbon'],1],
+  ['Which is the largest continent by area?',['Africa','Europe','Asia','North America'],2],
+  ['What is the capital of South Korea?',['Busan','Seoul','Incheon','Daegu'],1],
+  ['Who developed the theory of relativity?',['Newton','Einstein','Bohr','Hawking'],1],
+  ['Which fruit is the main ingredient of guacamole?',['Mango','Avocado','Lime','Banana'],1],
+  ['How many hours are in a week?',['148','156','168','180'],2],
+  ['Which country has the most population (2025)?',['USA','India','Indonesia','Brazil'],1],
+  ['What is the freezing point of water in Fahrenheit?',['0','32','50','100'],1],
+  ['Which planet is called the Morning Star?',['Mars','Venus','Mercury','Jupiter'],1],
+  ['Which instrument is the tabla?',['String','Wind','Percussion','Keyboard'],2],
+  ['Who is the author of "The Discovery of India"?',['Gandhi','Nehru','Tagore','Radhakrishnan'],1],
+  ['Which Indian state is the largest by area?',['Maharashtra','Rajasthan','Madhya Pradesh','Uttar Pradesh'],1],
+  ['What is the capital of Karnataka?',['Mysuru','Bengaluru','Hubballi','Mangaluru'],1],
+  ['Which river flows through Hyderabad?',['Krishna','Godavari','Musi','Kaveri'],2],
+  ['Who was the first Prime Minister of India?',['Sardar Patel','Jawaharlal Nehru','Lal Bahadur Shastri','Rajendra Prasad'],1],
+  ['Which is the national animal of India?',['Lion','Tiger','Elephant','Leopard'],1],
+  ['Which is the national flower of India?',['Rose','Lotus','Marigold','Jasmine'],1],
+  ['How many states does India have?',['26','28','29','30'],1],
+  ['Which cricketer is known as the "Master Blaster"?',['Virat Kohli','Sachin Tendulkar','MS Dhoni','Rahul Dravid'],1],
+  ['In which year did the first Moon landing happen?',['1959','1965','1969','1975'],2],
+  ['Which planet has the most prominent ring system?',['Uranus','Saturn','Neptune','Jupiter'],1],
+  ['What is the main gas in the Sun?',['Oxygen','Hydrogen','Carbon','Nitrogen'],1],
+  ['What is H2O2 commonly called?',['Water','Hydrogen peroxide','Salt','Ammonia'],1],
+  ['Which vitamin is found in citrus fruits?',['A','C','D','K'],1],
+  ['How many teeth does a typical adult have?',['28','30','32','36'],2],
+  ['What is the smallest unit of life?',['Atom','Cell','Organ','Tissue'],1],
+  ['Which planet is closest in size to Earth?',['Mars','Venus','Mercury','Neptune'],1],
+  ['Which sport uses a shuttlecock?',['Tennis','Badminton','Squash','Table tennis'],1],
+  ['How many rings are on the Olympic flag?',['4','5','6','7'],1],
+  ['In chess, which piece moves in an L shape?',['Bishop','Knight','Rook','Pawn'],1],
+  ['How many squares are on a chessboard?',['49','60','64','81'],2],
+  ['Which country won the 2022 FIFA World Cup?',['France','Brazil','Argentina','Germany'],2],
+  ['What is the capital of Italy?',['Milan','Rome','Venice','Naples'],1],
+  ['What is the capital of Russia?',['Saint Petersburg','Moscow','Kazan','Sochi'],1],
+  ['Which country is shaped like a boot?',['Spain','Italy','Greece','Portugal'],1],
+  ['Which is the smallest country in the world?',['Monaco','Vatican City','Malta','San Marino'],1],
+  ['Which desert covers much of northern Africa?',['Gobi','Sahara','Kalahari','Thar'],1],
+  ['What is the currency of the UK?',['Euro','Dollar','Pound sterling','Franc'],2],
+  ['What is the currency of India?',['Rupee','Rupiah','Taka','Ringgit'],0],
+  ['What is a group of fish called?',['Pack','School','Herd','Swarm'],1],
+  ['How many legs does a spider have?',['6','8','10','12'],1],
+  ['Which insect makes silk?',['Bee','Silkworm','Ant','Beetle'],1],
+  ['Which is the only mammal that lays eggs?',['Bat','Platypus','Dolphin','Kangaroo'],1],
+  ['What colour do you get mixing red and white?',['Orange','Pink','Purple','Brown'],1],
+  ['Which cloud type produces thunderstorms?',['Cirrus','Cumulonimbus','Stratus','Altocumulus'],1],
+  ['What is the process of water turning to vapour called?',['Condensation','Evaporation','Freezing','Melting'],1],
+  ['Which natural satellite orbits Earth?',['Phobos','The Moon','Titan','Europa'],1],
+  ['What is the capital of Nepal?',['Pokhara','Kathmandu','Lalitpur','Biratnagar'],1],
+  ['Who painted the ceiling of the Sistine Chapel?',['Raphael','Michelangelo','Leonardo','Donatello'],1],
+  ['What does CPU stand for?',['Central Processing Unit','Computer Personal Unit','Core Power Unit','Central Program Utility'],0],
+  ['Which company created the iPhone?',['Samsung','Apple','Google','Nokia'],1],
+  ['What does "www" stand for?',['World Wide Web','Wide World Web','Web World Wide','World Web Window'],0],
+  ['Which programming language is named after a snake?',['Java','Python','Ruby','Cobra'],1],
+  ['How many bits are in a byte?',['4','8','16','32'],1],
+  ['Which social platform uses a bird logo (originally)?',['Facebook','Twitter','Snapchat','LinkedIn'],1],
+  ['Which planet spins on its side?',['Uranus','Mars','Earth','Venus'],0],
+  ['What is 15 multiplied by 4?',['45','55','60','65'],2],
+  ['What is the next prime after 7?',['9','11','13','15'],1],
+  ['How many degrees are in a right angle?',['45','90','180','360'],1],
+  ['How many seconds are in an hour?',['360','600','3600','6000'],2],
+  ['Which planet has the longest year?',['Saturn','Uranus','Neptune','Jupiter'],2],
+  ['What is the capital of Spain?',['Barcelona','Madrid','Seville','Valencia'],1],
+  ['What is the capital of Thailand?',['Phuket','Bangkok','Chiang Mai','Pattaya'],1],
+  ['What is the capital of Turkey?',['Istanbul','Ankara','Izmir','Antalya'],1],
+  ['What is the capital of Argentina?',['Buenos Aires','Santiago','Lima','Montevideo'],0],
+  ['What is the capital of Kenya?',['Mombasa','Nairobi','Kampala','Addis Ababa'],1],
+  ['What is the capital of Pakistan?',['Karachi','Lahore','Islamabad','Peshawar'],2],
+  ['What is the capital of Sri Lanka (administrative)?',['Colombo','Sri Jayawardenepura Kotte','Kandy','Galle'],1],
+  ['What is the capital of Switzerland?',['Zurich','Geneva','Bern','Basel'],2],
+  ['Which river runs through London?',['Seine','Thames','Danube','Rhine'],1],
+  ['Which river runs through Paris?',['Seine','Thames','Tiber','Elbe'],0],
+  ['Which is the longest river in India?',['Yamuna','Ganga','Godavari','Brahmaputra'],1],
+  ['Which is the largest lake in the world by area?',['Lake Superior','Caspian Sea','Lake Victoria','Baikal'],1],
+  ['Which is the highest waterfall in the world?',['Niagara Falls','Angel Falls','Victoria Falls','Iguazu Falls'],1],
+  ['Which mountain range includes Mount Everest?',['Andes','Alps','Himalayas','Rockies'],2],
+  ['On which continent is the Amazon rainforest?',['Africa','South America','Asia','Australia'],1],
+  ['Which country has the city of Marrakech?',['Egypt','Morocco','Tunisia','Algeria'],1],
+  ['Which country is home to kangaroos in the wild?',['New Zealand','South Africa','Australia','Brazil'],2],
+  ['Which country is known for the tulip fields and windmills?',['Belgium','Netherlands','Denmark','Sweden'],1],
+  ['In which country would you find Machu Picchu?',['Peru','Mexico','Chile','Bolivia'],0],
+  ['Which country has a maple leaf on its flag?',['USA','Canada','Australia','Ireland'],1],
+  ['Which Indian city is known as the City of Joy?',['Mumbai','Kolkata','Chennai','Lucknow'],1],
+  ['Which Indian state is known as the Land of Spices?',['Kerala','Punjab','Assam','Goa'],0],
+  ['Which Indian city is called the Silicon Valley of India?',['Pune','Bengaluru','Hyderabad','Chennai'],1],
+  ['Which is the largest state in India by population?',['Maharashtra','Bihar','Uttar Pradesh','West Bengal'],2],
+  ['Where is the Charminar located?',['Delhi','Hyderabad','Agra','Jaipur'],1],
+  ['Which monument was built by Shah Jahan for his wife?',['Red Fort','Taj Mahal','Qutub Minar','India Gate'],1],
+  ['Who wrote the Indian national anthem?',['Bankim Chandra Chatterjee','Rabindranath Tagore','Sarojini Naidu','Subramania Bharati'],1],
+  ['Who was the first woman Prime Minister of India?',['Sarojini Naidu','Indira Gandhi','Pratibha Patil','Sonia Gandhi'],1],
+  ['What is the national bird of the USA?',['Bald eagle','Turkey','Robin','Hawk'],0],
+  ['Who is called the Missile Man of India?',['Vikram Sarabhai','A.P.J. Abdul Kalam','Homi Bhabha','C.V. Raman'],1],
+  ['Which Indian space agency launched Chandrayaan?',['NASA','ISRO','ESA','JAXA'],1],
+  ['What is the largest planet\'s famous moon with volcanoes called?',['Io','Titan','Europa','Callisto'],0],
+  ['Which planet has the moon Titan?',['Jupiter','Saturn','Neptune','Mars'],1],
+  ['What is the name of our galaxy?',['Andromeda','Milky Way','Sombrero','Whirlpool'],1],
+  ['What force pulls objects toward Earth?',['Magnetism','Gravity','Friction','Tension'],1],
+  ['How long does light from the Sun take to reach Earth, roughly?',['8 seconds','8 minutes','8 hours','8 days'],1],
+  ['What is the boiling point of water in Fahrenheit?',['180','200','212','250'],2],
+  ['Which gas do we exhale?',['Oxygen','Carbon dioxide','Hydrogen','Helium'],1],
+  ['What is the chemical symbol for sodium?',['S','So','Na','Sd'],2],
+  ['What is the chemical symbol for iron?',['Ir','Fe','In','I'],1],
+  ['What is the chemical symbol for silver?',['Si','Sv','Ag','Au'],2],
+  ['Which metal is attracted by a magnet?',['Copper','Aluminium','Iron','Gold'],2],
+  ['What is the common name for sodium chloride?',['Sugar','Salt','Baking soda','Vinegar'],1],
+  ['Which part of the eye controls how much light enters?',['Cornea','Pupil','Retina','Lens'],1],
+  ['Which organ is used for breathing?',['Heart','Lungs','Liver','Stomach'],1],
+  ['Which blood cells carry oxygen?',['White blood cells','Red blood cells','Platelets','Plasma'],1],
+  ['Which is the largest muscle in the human body?',['Biceps','Gluteus maximus','Heart','Quadriceps'],1],
+  ['How many chambers does the human heart have?',['2','3','4','5'],2],
+  ['Which animal is known as the king of the jungle?',['Tiger','Lion','Elephant','Leopard'],1],
+  ['Which is the largest species of shark?',['Great white','Whale shark','Hammerhead','Tiger shark'],1],
+  ['What do pandas mainly eat?',['Fish','Bamboo','Berries','Insects'],1],
+  ['Which bird cannot fly and lives in Antarctica?',['Ostrich','Penguin','Emu','Kiwi'],1],
+  ['How many legs does an insect have?',['4','6','8','10'],1],
+  ['Which animal produces wool?',['Goat','Sheep','Cow','Pig'],1],
+  ['What do caterpillars turn into?',['Beetles','Butterflies','Bees','Flies'],1],
+  ['Which sea animal has three hearts?',['Shark','Octopus','Dolphin','Seal'],1],
+  ['How many players are in a volleyball team on court?',['5','6','7','8'],1],
+  ['Which sport is associated with Roger Federer?',['Golf','Tennis','Cricket','Football'],1],
+  ['In which sport is the term "love" used for zero?',['Badminton','Tennis','Golf','Rugby'],1],
+  ['Which country hosts the Tour de France?',['Italy','France','Spain','Belgium'],1],
+  ['In which sport would you use a bat to hit a shuttlecock?',['Squash','Badminton','Tennis','Hockey'],1],
+  ['How many players are on an ice hockey team on the ice?',['5','6','7','11'],1],
+  ['How many runs make a century in cricket?',['50','100','150','200'],1],
+  ['How many stumps are in a cricket wicket?',['2','3','4','5'],1],
+  ['Which country has won the most cricket World Cups (ODI)?',['India','Australia','England','West Indies'],1],
+  ['Which Indian cricketer captained the 1983 World Cup win?',['Sunil Gavaskar','Kapil Dev','Sourav Ganguly','Ravi Shastri'],1],
+  ['Which game has "checkmate"?',['Ludo','Chess','Carrom','Snakes and Ladders'],1],
+  ['Which board game uses properties and rent?',['Scrabble','Monopoly','Clue','Risk'],1],
+  ['Who wrote "Hamlet"?',['Marlowe','Shakespeare','Milton','Chaucer'],1],
+  ['Who wrote "The Jungle Book"?',['Rudyard Kipling','Roald Dahl','Mark Twain','Enid Blyton'],0],
+  ['Which book series features Hogwarts?',['Narnia','Harry Potter','Percy Jackson','Twilight'],1],
+  ['Who composed the "Fifth Symphony" famous for its four-note opening?',['Mozart','Beethoven','Bach','Chopin'],1],
+  ['Which artist is known for cutting off part of his ear?',['Van Gogh','Picasso','Dali','Monet'],0],
+  ['How many colours are in the primary colour set (paint)?',['2','3','4','5'],1],
+  ['Which colour do you get mixing blue and red?',['Green','Purple','Orange','Brown'],1],
+  ['Which Disney character says "Let it go"?',['Moana','Elsa','Ariel','Belle'],1],
+  ['Which cartoon character lives in a pineapple under the sea?',['Patrick Star','SpongeBob SquarePants','Squidward','Mr. Krabs'],1],
+  ['What is the name of the toy cowboy in Toy Story?',['Buzz','Woody','Rex','Slinky'],1],
+  ['What is the largest toy block brand from Denmark?',['Mega Bloks','LEGO','K\'NEX','Meccano'],1],
+  ['What does GPS stand for?',['Global Positioning System','General Position Signal','Global Planet Search','Geo Path Service'],0],
+  ['What does "AI" stand for?',['Automatic Internet','Artificial Intelligence','Applied Input','Advanced Index'],1],
+  ['Which company makes the Android operating system?',['Apple','Google','Microsoft','Intel'],1],
+  ['Which key deletes the character to the left of the cursor?',['Enter','Backspace','Tab','Shift'],1],
+  ['What does USB stand for?',['Universal Serial Bus','United System Board','Universal Signal Box','Unified Serial Band'],0],
+  ['What is the binary representation of the number 2?',['01','10','11','100'],1],
+  ['How many minutes are in 2.5 hours?',['120','150','180','210'],1],
+  ['What is 12 squared?',['124','144','164','122'],1],
+  ['What is 25% of 200?',['25','50','75','100'],1],
+  ['What is the sum of angles in a triangle?',['90','180','270','360'],1],
+  ['What is the value of 7 × 8?',['54','56','58','64'],1],
+  ['How many sides does a decagon have?',['8','9','10','12'],2],
+  ['What is half of 3.5?',['1.25','1.75','2.25','1.5'],1],
+  ['Which month has 28 days in a non-leap year?',['January','February','March','April'],1],
+  ['How many days are in a week?',['5','6','7','8'],2],
+  ['Which is the first month of the year?',['January','March','December','June'],0],
+  ['What is the opposite of "ancient"?',['Old','Modern','Dusty','Broken'],1],
+  ['What is the plural of "child"?',['Childs','Children','Childes','Childrens'],1],
+  ['Which is a synonym of "happy"?',['Sad','Joyful','Angry','Tired'],1],
+  ['Which is the only even prime number?',['0','2','4','6'],1],
+  ['Which food is traditionally eaten with chopsticks?',['Pasta','Sushi','Pizza','Burger'],1],
+  ['Which country is famous for pasta?',['Italy','Mexico','Japan','India'],0],
+  ['Which drink is made from tea leaves and served in Britain at 4pm?',['Coffee','Tea','Cocoa','Lassi'],1],
+  ['Which spice makes curry yellow?',['Cumin','Turmeric','Chilli','Pepper'],1],
+  ['Which nut is used to make marzipan?',['Cashew','Almond','Peanut','Walnut'],1],
+  ['Which fruit has seeds on the outside?',['Strawberry','Apple','Orange','Banana'],0],
+  ['Which dairy product is made by churning cream?',['Cheese','Butter','Yogurt','Paneer'],1],
+  ['Which planet has the most prominent rings?',['Jupiter','Saturn','Uranus','Mars'],1],
+  ['Which gas do plants absorb from the air?',['Oxygen','Nitrogen','Carbon dioxide','Helium'],2],
+  ['Which animal is known as the ship of the desert?',['Horse','Camel','Elephant','Donkey'],1],
+  ['What is the capital of France?',['Lyon','Marseille','Paris','Nice'],2],
+  ['Which is the smallest prime number?',['0','1','2','3'],2],
+  ['How many minutes are in two hours?',['100','120','140','180'],1],
+  ['Which planet do we live on?',['Mars','Venus','Earth','Jupiter'],2],
+  ['What do bees make?',['Milk','Honey','Silk','Wax paper'],1],
+  ['What is the freezing point of water in Celsius?',['-10','0','10','32'],1],
+  ['Which is the tallest animal?',['Elephant','Giraffe','Horse','Camel'],1],
+  ['In which country is the Eiffel Tower?',['Italy','Spain','France','Germany'],2],
+  ['Which part of the plant makes food using sunlight?',['Root','Leaf','Stem','Seed'],1],
+  ['What is 12 multiplied by 12?',['124','132','144','154'],2],
+  ['Which is the largest land animal?',['Rhino','Hippo','African elephant','Giraffe'],2],
+  ['Which country is the Great Wall located in?',['Japan','India','China','Korea'],2],
+  ['What do we call a baby dog?',['Kitten','Cub','Puppy','Calf'],2],
+  ['Which season comes after summer?',['Spring','Autumn','Winter','Monsoon'],1],
+  ['How many bones are in the adult human body?',['106','206','306','406'],1],
+  ['Which country has the largest population?',['USA','India','Indonesia','Brazil'],1],
+  ['What is the square root of 81?',['7','8','9','11'],2],
+  ['Which organ helps us to see?',['Ear','Eye','Nose','Tongue'],1],
+  ['Which ocean lies between Africa and Australia?',['Atlantic','Indian','Arctic','Pacific'],1],
+  ['Which country is known as the Land of the Rising Sun?',['China','Japan','Thailand','Vietnam'],1],
+  ['Which planet is nearest to Earth?',['Mars','Venus','Jupiter','Saturn'],1],
+  ['Which shape has three sides?',['Square','Circle','Triangle','Pentagon'],2],
+  ['What is H2O commonly called?',['Salt','Water','Acid','Air'],1],
+  ['Which bird is known for its colourful tail feathers and dance?',['Crow','Sparrow','Peacock','Owl'],2],
+  ['How many hours are in a day?',['12','20','24','48'],2],
+  ['Which direction does the Sun rise from?',['West','North','East','South'],2],
+  ['Which animal gives us wool?',['Cow','Sheep','Pig','Hen'],1],
+  ['Which monument is in Agra?',['Qutub Minar','Taj Mahal','Charminar','India Gate'],1],
+  ['Which Indian city is home to the Charminar?',['Chennai','Hyderabad','Bengaluru','Kochi'],1],
+  ['Which Indian state is famous for backwaters and houseboats?',['Punjab','Kerala','Bihar','Assam'],1],
+  ['Which Indian state has Gandhinagar as its capital?',['Gujarat','Rajasthan','Goa','Odisha'],0],
+  ['What is the capital of Tamil Nadu?',['Madurai','Chennai','Coimbatore','Salem'],1],
+  ['Which Indian dance form comes from Kerala?',['Bhangra','Kathakali','Garba','Bihu'],1],
+  ['In which year did India become independent?',['1945','1947','1950','1952'],1],
+  ['Which is the highest mountain peak in the world?',['K2','Kangchenjunga','Mount Everest','Annapurna'],2],
+  ['Which desert is the largest hot desert in the world?',['Gobi','Thar','Sahara','Kalahari'],2],
+  ['Which is the smallest continent?',['Europe','Australia','Antarctica','South America'],1],
+  ['Which river flows through Egypt?',['Amazon','Nile','Danube','Thames'],1],
+  ['Which is the longest river in the world, by most measures?',['Nile','Yangtze','Mississippi','Ganga'],0],
+  ['Which city is known as the Big Apple?',['Los Angeles','Chicago','New York','Boston'],2],
+  ['What is the capital of the United Kingdom?',['London','Manchester','Edinburgh','Cardiff'],0],
+  ['What is the boiling point of water at sea level in Celsius?',['90','100','110','120'],1],
+  ['Which gas do humans breathe in to survive?',['Nitrogen','Oxygen','Hydrogen','Argon'],1],
+  ['What is the closest star to Earth?',['Sirius','The Sun','Polaris','Proxima Centauri'],1],
+  ['Which planet has a Great Red Spot?',['Mars','Jupiter','Saturn','Neptune'],1],
+  ['What force pulls objects towards the Earth?',['Magnetism','Friction','Gravity','Inertia'],2],
+  ['What is the hardest part of the human body?',['Bone','Tooth enamel','Nail','Skull'],1],
+  ['Which part of the body pumps blood?',['Brain','Heart','Lungs','Kidney'],1],
+  ['Which scientist proposed the theory of relativity?',['Newton','Einstein','Galileo','Darwin'],1],
+  ['Who discovered gravity after seeing a falling apple, according to the story?',['Einstein','Newton','Edison','Tesla'],1],
+  ['Who invented the light bulb, commonly credited?',['Tesla','Edison','Bell','Marconi'],1],
+  ['Which company makes the iPhone?',['Samsung','Apple','Google','Sony'],1],
+  ['What does WWW stand for?',['World Wide Web','World Web Window','Wide World Web','Web World Wide'],0],
+  ['Which key deletes the character before the cursor?',['Enter','Backspace','Tab','Shift'],1],
+  ['How many players are on a basketball team on court?',['4','5','6','7'],1],
+  ['In which sport do you score a century?',['Football','Cricket','Hockey','Tennis'],1],
+  ['How many players are in a cricket team?',['9','10','11','12'],2],
+  ['Which country hosted the 2016 Summer Olympics?',['China','Brazil','Greece','UK'],1],
+  ['Which game is played on a board with 64 squares?',['Ludo','Chess','Carrom','Snakes and Ladders'],1],
+  ['How many rings are in the Olympic symbol?',['4','5','6','7'],1],
+  ['Which sport is known as the king of sports in the world?',['Football','Cricket','Tennis','Golf'],0],
+  ['Which food is made from fermented milk?',['Butter','Yogurt','Cream','Ghee'],1],
+  ['Which vegetable is used to make french fries?',['Carrot','Potato','Onion','Beetroot'],1],
+  ['Which fruit is known to keep the doctor away?',['Banana','Apple','Grapes','Mango'],1],
+  ['Which country is famous for sushi?',['China','Japan','Korea','Thailand'],1],
+  ['Which Indian dish is made of rice and lentils cooked together?',['Khichdi','Pav bhaji','Dhokla','Poha'],0],
+  ['Which fruit is dried to make raisins?',['Plum','Grapes','Dates','Figs'],1],
+  ['What colour do you get by mixing blue and yellow?',['Green','Purple','Orange','Brown'],0],
+  ['What colour do you get by mixing red and white?',['Pink','Grey','Orange','Violet'],0],
+  ['What is the opposite of \'north\'?',['East','West','South','Up'],2],
+  ['Which word is a synonym of \'big\'?',['Tiny','Huge','Narrow','Slim'],1],
+  ['What is the past tense of \'run\'?',['Runned','Ran','Running','Runs'],1],
+  ['Which is a vowel?',['B','E','K','T'],1],
+  ['Which punctuation mark ends a question?',['Full stop','Comma','Question mark','Colon'],2],
+  ['Which author created Harry Potter?',['J. R. R. Tolkien','J. K. Rowling','Roald Dahl','C. S. Lewis'],1],
+  ['How many days are in February in a leap year?',['27','28','29','30'],2],
+  ['How many months have 31 days?',['5','6','7','8'],2],
+  ['What is 15% of 200?',['20','25','30','35'],2],
+  ['What is the sum of the angles in a triangle?',['90','180','270','360'],1],
+  ['What is 9 times 7?',['56','63','72','81'],1],
+  ['How many seconds are in a minute?',['30','60','90','100'],1],
+  ['Which Roman numeral represents 10?',['V','X','L','C'],1],
+  ['What is the capital of New Zealand?',['Auckland','Wellington','Christchurch','Hamilton'],1],
+  ['Which element has the chemical symbol Au?',['Silver','Gold','Argon','Aluminium'],1],
+  ['Which element has the chemical symbol Fe?',['Fluorine','Iron','Fermium','Lead'],1],
+  ['What is the most abundant gas in Earth\'s atmosphere?',['Oxygen','Nitrogen','Carbon dioxide','Argon'],1],
+  ['Which planet has the shortest day in the solar system?',['Mercury','Earth','Jupiter','Mars'],2],
+  ['What is the powerhouse of the cell?',['Nucleus','Mitochondria','Ribosome','Golgi body'],1],
+  ['Which scientist is known for the laws of motion?',['Faraday','Newton','Bohr','Kepler'],1],
+  ['What is the SI unit of force?',['Joule','Newton','Pascal','Watt'],1],
+  ['What is the SI unit of electrical resistance?',['Volt','Ohm','Ampere','Farad'],1],
+  ['What is the speed of light, approximately?',['300,000 km per second','30,000 km per second','3,000 km per second','3 million km per second'],0],
+  ['Which particle has a negative charge?',['Proton','Neutron','Electron','Photon'],2],
+  ['What is the pH of pure water?',['0','5','7','14'],2],
+  ['Which organ produces insulin?',['Liver','Pancreas','Kidney','Spleen'],1],
+  ['Which blood group is known as the universal donor?',['A','B','AB','O negative'],3],
+  ['Which galaxy is closest to the Milky Way among large spiral galaxies?',['Andromeda','Triangulum','Whirlpool','Sombrero'],0],
+  ['What is the name of the first artificial satellite launched in 1957?',['Explorer 1','Sputnik 1','Apollo 1','Vostok 1'],1],
+  ['Which Indian mission landed near the Moon\'s south pole in 2023?',['Chandrayaan-3','Mangalyaan','Aditya-L1','Gaganyaan'],0],
+  ['Which space agency operates the Hubble Space Telescope jointly with ESA?',['ISRO','NASA','JAXA','Roscosmos'],1],
+  ['What is the chemical symbol for potassium?',['P','Po','K','Pt'],2],
+  ['Which gas is used in balloons to make them float?',['Helium','Oxygen','Carbon dioxide','Nitrogen'],0],
+  ['Which is the lightest element?',['Helium','Hydrogen','Lithium','Carbon'],1],
+  ['Which is the only planet that spins on its side?',['Uranus','Venus','Mars','Neptune'],0],
+  ['Which is the hottest planet in the solar system?',['Mercury','Venus','Mars','Jupiter'],1],
+  ['Which layer of the Earth is the thickest?',['Crust','Mantle','Outer core','Inner core'],1],
+  ['Which scale measures earthquake magnitude, in its original form?',['Richter','Beaufort','Kelvin','Mohs'],0],
+  ['Which scale ranks mineral hardness?',['Mohs','Richter','Beaufort','Celsius'],0],
+  ['What is the deepest known part of the world\'s oceans?',['Java Trench','Mariana Trench','Puerto Rico Trench','Tonga Trench'],1],
+  ['Which is the largest country in the world by area?',['Canada','China','Russia','USA'],2],
+  ['Which is the smallest country in the world by area?',['Monaco','Vatican City','Malta','Liechtenstein'],1],
+  ['Which African country has the largest area?',['Algeria','Nigeria','Egypt','South Africa'],0],
+  ['What is the capital of Vietnam?',['Ho Chi Minh City','Hanoi','Da Nang','Hue'],1],
+  ['What is the capital of Norway?',['Oslo','Bergen','Stockholm','Helsinki'],0],
+  ['What is the capital of Portugal?',['Porto','Lisbon','Madrid','Faro'],1],
+  ['Which is the longest mountain range on land?',['Alps','Andes','Rockies','Himalayas'],1],
+  ['Which lake is the deepest in the world?',['Lake Victoria','Lake Baikal','Lake Superior','Lake Titicaca'],1],
+  ['Which Indian river is known as the Sorrow of Bihar?',['Kosi','Ganga','Son','Gandak'],0],
+  ['Through which Indian city does the Sabarmati river flow?',['Surat','Ahmedabad','Vadodara','Rajkot'],1],
+  ['Which is the largest state in India by area?',['Madhya Pradesh','Rajasthan','Maharashtra','Uttar Pradesh'],1],
+  ['Which is the smallest state in India by area?',['Sikkim','Goa','Tripura','Manipur'],1],
+  ['Which Indian city is called the City of Joy?',['Mumbai','Kolkata','Chennai','Delhi'],1],
+  ['Which Indian city hosts the Gateway of India?',['Delhi','Mumbai','Kolkata','Pune'],1],
+  ['Who was the first woman to be a Prime Minister of India?',['Indira Gandhi','Sarojini Naidu','Sonia Gandhi','Pratibha Patil'],0],
+  ['Who was the first Indian to win a Nobel Prize?',['C. V. Raman','Rabindranath Tagore','Amartya Sen','Hargobind Khorana'],1],
+  ['Who was the first Indian woman to go to space?',['Kalpana Chawla','Sunita Williams','Sarla Thakral','Tessy Thomas'],0],
+  ['Who is known as the Missile Man of India?',['Homi Bhabha','A. P. J. Abdul Kalam','Vikram Sarabhai','Satish Dhawan'],1],
+  ['Which Indian mathematician is known for his work on infinite series and was born in 1887?',['Ramanujan','Aryabhata','Bhaskara','Harish-Chandra'],0],
+  ['Who is known as the Father of the Indian Constitution?',['B. R. Ambedkar','Rajendra Prasad','Jawaharlal Nehru','Sardar Patel'],0],
+  ['In which year did the first Indian cricket World Cup win happen?',['1975','1983','1987','1992'],1],
+  ['In which year was the first modern Olympic Games held?',['1884','1896','1900','1912'],1],
+  ['Which city hosted the 2012 Summer Olympics?',['Beijing','London','Athens','Rio de Janeiro'],1],
+  ['Which country has won the most FIFA World Cup titles?',['Germany','Argentina','Brazil','Italy'],2],
+  ['In tennis, what is a score of zero called?',['Nil','Love','Duck','Blank'],1],
+  ['In cricket, what is it called when a bowler takes three wickets in three consecutive balls?',['Hat-trick','Triple','Treble','Streak'],0],
+  ['How many players are on the field for one team in baseball?',['7','8','9','11'],2],
+  ['In which sport would you perform a slam dunk?',['Volleyball','Basketball','Netball','Handball'],1],
+  ['What is the length of an Olympic swimming pool?',['25 m','50 m','75 m','100 m'],1],
+  ['What is the distance of a marathon?',['26.2 miles','30 miles','20 miles','42 miles'],0],
+  ['In which event is the Fosbury Flop technique used?',['Pole vault','High jump','Long jump','Hurdles'],1],
+  ['Which board game uses the terms checkmate and stalemate?',['Draughts','Chess','Go','Backgammon'],1],
+  ['How many squares are on a standard Scrabble board along one side?',['13','15','17','19'],1],
+  ['Who wrote the novel \'1984\'?',['Aldous Huxley','George Orwell','Ray Bradbury','H. G. Wells'],1],
+  ['Who wrote \'Pride and Prejudice\'?',['Charlotte Bronte','Jane Austen','Emily Bronte','George Eliot'],1],
+  ['Who wrote \'The Hobbit\'?',['C. S. Lewis','J. R. R. Tolkien','Roald Dahl','Enid Blyton'],1],
+  ['Who wrote the poem \'Daffodils\', also known as \'I Wandered Lonely as a Cloud\'?',['Wordsworth','Keats','Shelley','Byron'],0],
+  ['Who wrote \'Malgudi Days\'?',['R. K. Narayan','Ruskin Bond','Mulk Raj Anand','Khushwant Singh'],0],
+  ['Who painted \'The Starry Night\'?',['Monet','Van Gogh','Cezanne','Dali'],1],
+  ['Who painted \'Guernica\'?',['Picasso','Matisse','Goya','Rembrandt'],0],
+  ['Who composed the \'Moonlight Sonata\'?',['Mozart','Beethoven','Bach','Chopin'],1],
+  ['Which composer wrote \'The Four Seasons\'?',['Vivaldi','Handel','Haydn','Verdi'],0],
+  ['How many keys are on a standard piano?',['66','76','88','99'],2],
+  ['Which instrument is Ravi Shankar famous for playing?',['Sitar','Flute','Tabla','Sarod'],0],
+  ['Which film won the first ever Academy Award for Best Picture?',['Wings','Sunrise','Ben-Hur','Casablanca'],0],
+  ['Which animated studio made \'Toy Story\'?',['DreamWorks','Pixar','Disney Classics','Illumination'],1],
+  ['Which Indian film was the first to be nominated for the Best Foreign Language Film Oscar?',['Mother India','Lagaan','Salaam Bombay!','Pather Panchali'],0],
+  ['Who directed the film \'Jurassic Park\'?',['James Cameron','Steven Spielberg','George Lucas','Ridley Scott'],1],
+  ['Who is credited with inventing the World Wide Web?',['Bill Gates','Tim Berners-Lee','Steve Jobs','Vint Cerf'],1],
+  ['What does HTML stand for?',['HyperText Markup Language','High Text Machine Language','Hyperlink Tool Markup Language','Home Tool Markup Language'],0],
+  ['What does \'USB\' stand for?',['Universal Serial Bus','United System Board','Universal Signal Bridge','Unified Serial Block'],0],
+  ['Which programming language is named after a type of snake?',['Ruby','Python','Java','Swift'],1],
+  ['What does \'GPS\' stand for?',['Global Positioning System','General Path Signal','Global Planet Scanner','Geo Position Service'],0],
+  ['Which was the first widely used web browser with a graphical interface, released in 1993?',['Mosaic','Chrome','Firefox','Opera'],0],
+  ['Which Indian IT hub is called the Silicon Valley of India?',['Hyderabad','Bengaluru','Pune','Chennai'],1],
+  ['What is the currency of the United Kingdom?',['Euro','Pound sterling','Dollar','Franc'],1],
+  ['What is the currency of South Africa?',['Rand','Peso','Dinar','Shilling'],0],
+  ['What is the currency of Switzerland?',['Euro','Swiss franc','Krone','Pound'],1],
+  ['What is the currency of Thailand?',['Baht','Ringgit','Dong','Rupiah'],0],
+  ['Which spice is the world\'s most expensive by weight?',['Saffron','Vanilla','Cardamom','Cinnamon'],0],
+  ['Which country is the largest producer of coffee?',['Colombia','Brazil','Vietnam','Ethiopia'],1],
+  ['Which country is the largest producer of tea in the world?',['India','China','Kenya','Sri Lanka'],1],
+  ['From which country does the dish paella come?',['Portugal','Spain','Italy','Mexico'],1],
+  ['Which grain is the main ingredient in traditional Italian risotto?',['Wheat','Rice','Barley','Corn'],1],
+  ['What is the main ingredient of guacamole?',['Avocado','Tomato','Lime','Chickpea'],0],
+  ['Which nutrient is the main source of energy in the body?',['Protein','Carbohydrates','Vitamins','Minerals'],1],
+  ['Which vitamin helps blood to clot?',['A','C','K','D'],2],
+  ['What is a group of lions called?',['Pack','Pride','Herd','Flock'],1],
+  ['What is a group of crows called?',['Murder','Pride','Swarm','Gaggle'],0],
+  ['Which mammal can fly?',['Bat','Flying squirrel','Penguin','Ostrich'],0],
+  ['Which animal has the longest lifespan among land animals?',['Elephant','Giant tortoise','Parrot','Crocodile'],1],
+  ['Which bird cannot fly and is the tallest living bird?',['Emu','Ostrich','Penguin','Kiwi'],1],
+  ['What is the largest species of bear?',['Brown bear','Polar bear','Black bear','Sloth bear'],1],
+  ['What is the study of fungi called?',['Mycology','Botany','Zoology','Ecology'],0],
+  ['What is the study of weather called?',['Geology','Meteorology','Astronomy','Ecology'],1],
+  ['What is the study of rocks called?',['Geology','Biology','Chemistry','Cartography'],0],
+  ['Which ancient wonder was located in Alexandria?',['Hanging Gardens','Lighthouse','Colossus','Mausoleum'],1],
+  ['Which civilisation built Machu Picchu?',['Aztec','Inca','Maya','Olmec'],1],
+  ['Which empire built the Colosseum?',['Greek','Roman','Persian','Ottoman'],1],
+  ['Which explorer is known for sailing to America in 1492?',['Vasco da Gama','Christopher Columbus','Magellan','Marco Polo'],1],
+  ['Which explorer found the sea route from Europe to India in 1498?',['Vasco da Gama','Columbus','Cook','Drake'],0],
+  ['Which ancient city was buried by the eruption of Mount Vesuvius in 79 CE?',['Pompeii','Athens','Carthage','Troy'],0],
+  ['Which wall fell in 1989 and symbolised the end of a divided city?',['Berlin Wall','Great Wall','Hadrian\'s Wall','Wall of Troy'],0],
+  ['What is the name of the ship that sank in 1912 after hitting an iceberg?',['Titanic','Lusitania','Britannic','Olympic'],0],
+  ['What was the name of the plane flown by the Wright brothers?',['Flyer','Spirit','Eagle','Falcon'],0],
+  ['Who was the first person to fly solo across the Atlantic?',['Charles Lindbergh','Amelia Earhart','Howard Hughes','Orville Wright'],0],
+  ['In which year did the Second World War end?',['1943','1945','1947','1950'],1],
+  ['Which Roman numeral represents 1000?',['C','D','M','L'],2],
+  ['What is the next prime number after 7?',['9','11','13','15'],1],
+  ['What is 2 to the power of 10?',['512','1000','1024','2048'],2],
+  ['What is the value of pi, to two decimal places?',['3.12','3.14','3.16','3.41'],1],
+  ['How many edges does a cube have?',['6','8','10','12'],3],
+  ['What is the next number in the series 2, 4, 8, 16?',['24','30','32','64'],2],
+  ['What is the sum of the first ten whole numbers from 1 to 10?',['45','50','55','60'],2],
+  ['What is the cube of 5?',['15','25','100','125'],3],
+  ['How many vertices does a cube have?',['6','8','10','12'],1],
+  ['Which number is a perfect square?',['50','64','72','80'],1],
+  ['Which is the odd one out: Mercury, Venus, Moon, Mars?',['Mercury','Venus','Moon','Mars'],2],
+  ['Which word is a palindrome?',['Level','Table','Garden','Planet'],0],
+  ['Which letter does not appear in the word \'quick\'?',['U','I','T','C'],2],
+  ['What is the plural of \'mouse\' when speaking of animals?',['Mouses','Mice','Mices','Mouse\'s'],1],
+  ['Which is the correct spelling?',['Necessary','Neccessary','Necesary','Neccesary'],0],
+  ['What is the antonym of \'generous\'?',['Kind','Selfish','Gentle','Brave'],1],
+  ['What is the opposite of \'expand\'?',['Grow','Contract','Stretch','Spread'],1],
+  ['Which figure of speech is \'as brave as a lion\'?',['Metaphor','Simile','Idiom','Pun'],1],
+  ['What do we call a word that sounds the same as another but has a different meaning, like \'night\' and \'knight\'?',['Synonym','Homophone','Antonym','Acronym'],1],
+  ['How many time zones does the mainland of India use?',['1','2','3','4'],0],
+  ['Which bridge is located in San Francisco?',['Tower Bridge','Golden Gate Bridge','Brooklyn Bridge','Sydney Harbour Bridge'],1],
+  ['Which is the tallest building in the world, as of recent years?',['Shanghai Tower','Burj Khalifa','Taipei 101','One World Trade Center'],1],
+  ['Which city is known as the Eternal City?',['Rome','Athens','Paris','Cairo'],0],
+  ['Which city is known as the City of Canals?',['Venice','Amsterdam','Bruges','Both Venice and Amsterdam'],3],
+  ['Which country is home to the kangaroo and koala?',['New Zealand','South Africa','Australia','Brazil'],2],
+  ['Which ocean is the Bermuda Triangle in?',['Pacific','Atlantic','Indian','Arctic'],1],
+  ['Which line divides the Earth into Northern and Southern Hemispheres?',['Equator','Prime Meridian','Tropic of Cancer','Arctic Circle'],0],
+  ['Which line of longitude is 0 degrees?',['Equator','Prime Meridian','Tropic of Capricorn','International Date Line'],1],
+  ['In which direction does the Earth rotate?',['West to east','East to west','North to south','South to north'],0],
+  ['What causes the tides on Earth?',['Wind','The Moon\'s gravity','Earth\'s rotation only','Ocean currents'],1],
+  ['What is the process by which plants lose water through leaves?',['Transpiration','Respiration','Digestion','Fermentation'],0],
+  ['What do we call animals that eat only plants?',['Carnivores','Herbivores','Omnivores','Insectivores'],1],
+  ['Which gas do we exhale more of than we inhale?',['Oxygen','Nitrogen','Carbon dioxide','Hydrogen'],2],
+  ['What is the term for a baby kangaroo?',['Joey','Cub','Kit','Pup'],0],
+  ['What do you call a baby swan?',['Cygnet','Gosling','Duckling','Chick'],0],
+  ['What gas do plants absorb from the air for photosynthesis?',['Oxygen','Carbon dioxide','Nitrogen','Helium'],1],
+  ['What is the hardest natural substance on Earth?',['Gold','Iron','Diamond','Quartz'],2],
+  ['Which blood cells help fight infection?',['Red blood cells','Platelets','Plasma','White blood cells'],3],
+  ['Which organ pumps blood around the human body?',['Heart','Liver','Lungs','Kidney'],0],
+  ['What force keeps us on the ground?',['Friction','Magnetism','Gravity','Inertia'],2],
+  ['Which country has the city of Marrakesh?',['Egypt','Morocco','Tunisia','Kenya'],1],
+  ['Which continent is the Amazon rainforest in?',['Africa','Asia','Australia','South America'],3],
+  ['Mount Kilimanjaro is found in which country?',['Kenya','Uganda','Tanzania','Ethiopia'],2],
+  ['Which Indian state is known as the Land of Five Rivers?',['Haryana','Punjab','Gujarat','Bihar'],1],
+  ['Which sea lies between Europe and Africa?',['Mediterranean Sea','Red Sea','Black Sea','Caspian Sea'],0],
+  ['Who was the first Prime Minister of independent India?',['Sardar Patel','Lal Bahadur Shastri','Rajendra Prasad','Jawaharlal Nehru'],3],
+  ['Who wrote the Indian national anthem \'Jana Gana Mana\'?',['Bankim Chandra Chatterjee','Rabindranath Tagore','Sarojini Naidu','Subramania Bharati'],1],
+  ['Which monument in Agra was built by Shah Jahan?',['Red Fort','Qutub Minar','Taj Mahal','Charminar'],2],
+  ['Which Indian city is called the Pink City?',['Jodhpur','Udaipur','Agra','Jaipur'],3],
+  ['Which festival is known as the festival of colours?',['Diwali','Holi','Eid','Pongal'],1],
+  ['What is the national animal of India?',['Lion','Elephant','Tiger','Leopard'],2],
+  ['Who wrote \'Romeo and Juliet\'?',['William Shakespeare','Charles Dickens','Jane Austen','Mark Twain'],0],
+  ['Who wrote the Harry Potter books?',['Roald Dahl','J. K. Rowling','Enid Blyton','C. S. Lewis'],1],
+  ['Which Indian author wrote \'Malgudi Days\'?',['Ruskin Bond','Premchand','Amitav Ghosh','R. K. Narayan'],3],
+  ['How many players are on a football (soccer) team on the field?',['9','10','11','12'],2],
+  ['In which sport do you score a \'try\'?',['Cricket','Rugby','Hockey','Baseball'],1],
+  ['Which country won the first FIFA World Cup in 1930?',['Brazil','Argentina','Italy','Uruguay'],3],
+  ['How many runs is a six in cricket worth?',['4','5','6','8'],2],
+  ['What is the national sport of Japan?',['Judo','Sumo','Karate','Baseball'],1],
+  ['What do you call a polygon with eight sides?',['Heptagon','Nonagon','Octagon','Decagon'],2],
+  ['What does \'www\' stand for in a web address?',['World Web Window','Wide World Web','Web World Wire','World Wide Web'],3],
+  ['Which company created the Android operating system?',['Apple','Google','Microsoft','Nokia'],1],
+  ['What is the plural of \'mouse\' for the animal?',['Mouses','Mices','Mice','Meese'],2],
+  ['What is the opposite of \'ancient\'?',['Old','Modern','Antique','Historic'],1],
+  ['Which is the largest mammal in the world?',['African elephant','Giraffe','Hippopotamus','Blue whale'],3],
+  ['Which spice gives curry its yellow colour?',['Cumin','Chilli','Turmeric','Cardamom'],2]
+];
+const WORDS = [
+  ['pizza','Cheesy circle of joy'],['jungle','Tarzan\'s neighbourhood'],['rocket','Goes up, loudly'],['guitar','Six strings, zero chill'],
+  ['pyramid','Old triangle in Egypt'],['volcano','Mountain with anger issues'],['penguin','Tuxedo, but a bird'],['wizard','Pointy hat, big opinions'],
+  ['bubble','Fragile and shiny'],['cactus','Do not hug it'],['galaxy','Lots of stars, one home'],['pancake','Flip it twice'],
+  ['rainbow','Seven colours after rain'],['castle','Home of kings and queens'],['dragon','Fire-breathing legend'],['island','Land surrounded by water'],
+  ['thunder','Loud rumble after lightning'],['bicycle','Two wheels, pedal power'],['library','Quiet room full of books'],['dolphin','Clever swimmer with a smile'],
+  ['lantern','Carries light in the dark'],['mountain','Higher than a hill'],['balloon','Floats when filled with helium'],['monsoon','Seasonal rains'],
+  ['elephant','Big ears, long trunk'],['diamond','The hardest gem'],['cricket','Bat, ball and bowled over'],['sunrise','Start of the day'],
+  ['harvest','Autumn gathering time'],['compass','Always points north'],['umbrella','Rain\'s worst enemy'],['teacher','Gives homework, takes names'],
+  ['sandwich','Two slices, one filling'],['trumpet','Brassy blower of notes'],['whistle','Referee\'s favourite tool'],['blanket','Cozy cover for the couch'],
+  ['football','Played with feet, loved by millions'],['chocolate','Sweet brown temptation'],['telescope','Brings the stars closer'],['butterfly','Caterpillar\'s glow-up'],
+  ['kangaroo','Pouch, hop and boxing gloves'],['giraffe','Tall neck, spotted coat'],['octopus','Eight arms, no elbows'],['crocodile','Swamp snapper with a big grin'],
+  ['scooter','Two wheels and a kick'],['skyscraper','Tall building that scrapes clouds'],['airport','Where planes sleep'],['festival','Lights, food and celebration'],
+  ['passport','Needed for crossing borders'],['notebook','Where homework lives'],['calendar','Counts the days'],['sunflower','Yellow face that follows the sun'],
+  ['waterfall','River taking a big drop'],['campfire','Marshmallows and ghost stories'],['treasure','X marks the spot'],['pirate','Eye patch, parrot, ship'],
+  ['astronaut','Walks on the Moon'],['detective','Magnifying glass and hunches'],['scientist','Lab coat and curiosity'],['painter','Brush in hand, colours everywhere'],
+  ['keyboard','Where the typing happens'],['internet','Connects the whole world'],['battery','Runs out at the worst time'],['headphones','Private music for your ears'],
+  ['mirror','Shows you yourself'],['window','Glass you can see through'],['pillow','Soft head rest'],['cookie','Crunchy treat with chips'],
+  ['sunglasses','Shades for bright days'],['snowman','Carrot nose, coal eyes'],['lighthouse','Tower that guides ships'],['hurricane','Spinning storm with a name'],
+  ['avalanche','Snow rushing down the slope'],['carnival','Rides, games and cotton candy'],['marathon','Very long running race'],['champion','The one who wins it all'],
+  ['firework','Bang and sparkle in the night sky'],['umpire','Calls the shots in cricket'],['saxophone','Smooth jazz horn'],['parachute','Opens up after the jump'],
+  ['submarine','Boat that goes under the sea'],['tornado','Funnel of wind'],['mosquito','Tiny buzzing blood-sucker'],['ladder','Climb it one step at a time'],['journey','A long trip, often with a story'],['harmony','Voices blending nicely'],['volcanic','Like a mountain that erupts'],['chimney','Where Santa comes in'],
+  ['blizzard','Heavy snow and howling wind'],['postcard','Greetings from a holiday'],['stadium','Where fans roar'],['gardener','Plants and waters for a living'],
+  ['teaspoon','Small stirrer for chai'],['sailboat','Wind-powered floater'],['robot','Beep boop, mechanical friend'],['computer','Thinks in ones and zeros'],
+  ['spaghetti','Long pasta noodles'],['strawberry','Red fruit with outside seeds'],['pineapple','Spiky tropical fruit'],
+  ['mushroom','Fungus with a cap'],['sandcastle','Beach building that waves destroy'],['seashell','Ocean souvenir you hold to your ear'],['starfish','Five arms, lives on the sea floor'],
+  ['jellyfish','Wobbly, stinging swimmer'],['hedgehog','Spiky little garden visitor'],['squirrel','Nut collector in the trees'],['flamingo','Pink bird on one leg'],
+  ['peacock','National bird with a fancy tail'],['tortoise','Slow and steady, with a shell'],['chameleon','Changes colour to blend in'],['gorilla','Big strong ape'],
+  ['cheetah','Fastest on four legs'],['panther','Sleek black big cat'],['antelope','Graceful grazing runner'],['buffalo','Heavy horned herd animal'],
+  ['mystery','Something to be solved'],['adventure','An exciting journey'],['fantasy','Land of dragons and magic'],
+  ['superhero','Wears a cape and saves the day'],['musician','Plays or sings for an audience'],['dancer','Moves to the rhythm'],['magician','Pulls rabbits from hats'],
+  ['firefighter','Rushes toward flames'],['astronomy','Study of the stars'],['geometry','Maths of shapes and angles'],['tomorrow','The day after today'],['weekend','Saturday and Sunday'],['birthday','Cake, candles and gifts'],['vacation','Time off to relax'],
+  ['monkey','Banana lover swinging in trees'],['teddy','Cuddly bear toy'],['puzzle','Pieces to fit together'],['chessboard','Sixty-four squares'],
+  ['trophy','Prize for the winner'],['ticket','Entry pass for a show'],['sprinkle','Tiny colourful cake topping'],['lemonade','Sour and sweet summer drink'],
+  ['popcorn','Movie snack that pops'],['milkshake','Thick cold drink with a straw'],['noodles','Slurpy strands in a bowl'],['biryani','Fragrant rice dish with spice'],
+  ['samosa','Triangle snack with potato filling'],['mango','King of fruits in India'],['coconut','Hard shell with water inside'],['banyan','India\'s national tree'],
+  ['balcony','Outdoor perch above the street'],['blossom','Spring flower on a tree'],['brigade','Organised group of firefighters or soldiers'],['cabinet','Cupboard with doors and shelves'],['canvas','Surface an artist paints on'],['caravan','Home on wheels'],['cushion','Soft pad for a sofa'],['daffodil','Yellow spring flower'],['dinosaur','Giant reptile from long ago'],['doorbell','Ring it to announce yourself'],['eclipse','The Moon hides the Sun'],['engine','Makes a car go'],['explorer','Goes where few have been'],['farmer','Grows crops and raises animals'],['feather','Light and found on birds'],['fountain','Water jet in a park'],['freedom','Being free to choose'],['garlic','Pungent bulb in the kitchen'],['glacier','Slow river of ice'],['goblet','Fancy cup with a stem'],['grocery','Shop for daily food'],['hammer','Tool for nails'],['harbour','Where ships dock'],['holiday','Time off from work or school'],['igloo','Home made of ice blocks'],['jasmine','White fragrant flower'],['kitchen','Room for cooking'],['ladybird','Red beetle with black spots'],['lizard','Small reptile that climbs walls'],['magnet','Pulls iron towards it'],['meadow','Grassy field full of flowers'],['monument','Built to remember something'],['necklace','Jewellery for the neck'],['orchard','Garden of fruit trees'],['package','Parcel wrapped for delivery'],['palace','Where royalty lives'],['pebble','Small smooth stone'],['pencil','Write with it, then erase'],['picnic','Meal eaten outdoors on a blanket'],['planet','Orbits a star'],['pumpkin','Orange vegetable carved at Halloween'],['quarter','One of four equal parts'],['rainfall','Water falling from clouds'],['ribbon','Strip of fabric to tie a gift'],['sandals','Open footwear for summer'],['scarecrow','Stands in fields to frighten birds'],['seesaw','Playground ride that goes up and down'],['shadow','Dark shape that follows you'],['spider','Eight legs and a web'],['stairs','Steps between floors'],['sweater','Knitted top for cold days'],['tambourine','Jingly hand percussion'],['teapot','Pours chai or tea'],['thermos','Keeps your drink hot'],['toaster','Pops up golden bread'],['tractor','Farm vehicle with big wheels'],['trolley','Pushed around a supermarket'],['tunnel','Passage through a mountain'],['turtle','Sea reptile with a shell'],['village','Small community in the countryside'],['volleyball','Hit over the net with your hands'],['wardrobe','Where clothes hang'],['whisper','Speak very softly'],['windmill','Turns in the breeze'],['zebra','Striped horse relative'],['blueberry','Small blue fruit in muffins'],['cinnamon','Brown spice from tree bark'],['dumpling','Stuffed dough parcel'],['pomegranate','Fruit full of ruby seeds'],['jalebi','Orange spiral sweet soaked in syrup'],['laddoo','Round Indian sweet'],['rangoli','Colourful floor pattern at festivals'],['sitar','Indian string instrument'],['tabla','Pair of Indian drums'],['lotus','India\'s national flower'],['rickshaw','Three-wheeler taxi'],
+  ['sapphire','Deep blue gemstone'],['emerald','Green gem, May\'s birthstone'],['elevator','Lift between floors'],['backpack','Carried on the shoulders to school'],['bookshelf','Where the novels line up'],['raincoat','Waterproof jacket'],['fireplace','Cosy hearth in winter'],['bakery','Fresh bread and cakes'],['hospital','Doctors and nurses work here'],['museum','Old things behind glass'],['theatre','Curtains, stage and applause'],['orchestra','Many instruments, one conductor'],['violin','Fiddle with four strings'],['drummer','Keeps the band in time'],['poetry','Verses and rhymes'],['author','Writes the book'],['rooster','Wakes the farm at dawn'],['sparrow','Small brown garden bird'],['parrot','Colourful bird that mimics speech'],['eagle','Sharp-eyed bird of prey'],['lobster','Red when boiled, pincers when not'],['seahorse','Tiny swimmer where dad carries the eggs'],['camel','Humps for the desert trek'],['leopard','Spots that never change'],['rhinoceros','Horned giant of the savanna'],['hippopotamus','River giant with a huge mouth'],['woodpecker','Taps on trees all day'],['beehive','Busy home for honey makers'],['anthill','Tiny tunnels, big colony'],['cobweb','Spider\'s silky trap'],['thunderstorm','Lightning, rumbles and heavy rain'],['drizzle','Very light rain'],['rainforest','Dense wet jungle with towering trees'],['desert','Sand, heat and very little rain'],['canyon','Deep valley carved by a river'],['badminton','Shuttlecock and racket'],['swimming','Strokes in a pool'],['gymnastics','Flips, beams and bars'],['archery','Bow, arrow and bullseye'],['skateboard','Four small wheels under your feet'],['snowflake','Unique frozen crystal'],['icicle','Frozen drip hanging from a roof'],['tandoori','Cooked in a clay oven'],['paratha','Layered flatbread, good with curd'],['chutney','Tangy dip for snacks'],['pickle','Spicy preserved relish'],['buttermilk','Cooling drink from curd'],['sweetcorn','Yellow kernels on a cob'],['broccoli','Little green trees on your plate'],['cucumber','Cool green salad vegetable'],['avocado','Green fruit used in guacamole'],['watermelon','Big green fruit with red pulp'],['tangerine','Small loose-skinned orange'],['diwali','Festival of lights and sweets'],['tricycle','Three wheels for toddlers'],['treehouse','Hideout among the branches'],['playground','Swings, slides and seesaws'],['scoreboard','Shows who is winning'],['goalkeeper','Last line of defence in football'],['fisherman','Casts a net at sea'],['shepherd','Looks after the sheep'],['carpenter','Works with wood and nails'],['architect','Designs buildings'],['engineer','Builds bridges and machines'],['pharmacy','Shop for medicines']
+];
+/* Session-wide "no repeats": each room remembers what it has already asked. */
+let USED = {};
+function draw(key, pool, n, id = x=>x[0]){
+  const u = USED[key] = USED[key] || new Set();
+  let fresh = shuffle(pool.filter(x=>!u.has(id(x))));
+  if(fresh.length<n){
+    const keep = fresh; u.clear(); keep.forEach(x=>u.add(id(x)));
+    fresh = keep.concat(shuffle(pool.filter(x=>!u.has(id(x)))).slice(0,n-keep.length));
+  }
+  const out = fresh.slice(0,n); out.forEach(x=>u.add(id(x))); return out;
+}
+function uniqueMath(){
+  const u = USED.math = USED.math || new Set(); let q, t = 0;
+  do { q = mathQ(); } while(u.has(q[0]) && ++t<60);
+  u.add(q[0]); return q;
+}
+
+let S = {screen:'home', game:'trivia', mode:'online', players:[], room:'', g:null};
+let ME = 'me', PEER = null, GCONN = null, joinWait = null;
+const CONNS = {};
+/* Peer-to-peer fails on some mobile networks without a TURN relay. Put your TURN credentials here, and
+   (optionally) your own PeerJS server in PEER_OPTS, e.g. {host:'peer.example.com', port:443, secure:true, path:'/'}. */
+const TURN = [];   /* e.g. [{urls:'turn:turn.example.com:3478', username:'user', credential:'pass'}] */
+const PEER_OPTS = {};
+const peerOpts = () => Object.assign({config:{iceServers:[{urls:'stun:stun.l.google.com:19302'},{urls:'stun:stun1.l.google.com:19302'},{urls:'stun:global.stun.twilio.com:3478'},...TURN]}}, PEER_OPTS);
+const send = m => { try{
+  if(S.role==='guest'){ GCONN && GCONN.open && GCONN.send(m); }
+  else Object.values(CONNS).forEach(c=>{ if(c.open && (!m.to || m.to===c.peer)) c.send(m); });
+}catch(e){} };
+const multi = () => S.players.some(p=>p.remote);
+const newCode = () => Array.from({length:4},()=>'ABCDEFGHJKLMNPQRSTUVWXYZ'[Math.floor(Math.random()*24)]).join('');
+function dropPeer(){ try{ PEER && PEER.destroy(); }catch(e){} PEER=null; GCONN=null; Object.keys(CONNS).forEach(k=>delete CONNS[k]); }
+let timers = [];
+const later = (fn, ms) => { const t = setTimeout(fn, ms); timers.push(t); return t; };
+const clearAll = () => { timers.forEach(clearTimeout); timers = []; };
+
+function toast(msg){ const t = document.createElement('div'); t.className='toast pop'; t.textContent=msg; document.body.append(t); setTimeout(()=>t.remove(),2200); }
+function go(screen){ clearAll(); S.screen = screen; render(); window.scrollTo(0,0); }
+const RULES = {
+  trivia:['Ten multiple-choice questions. Twenty seconds each.','Correct answers earn 100 points, plus up to 100 for speed.','Online, everyone answers at the same time and waits at the leaderboard. On one screen, players take turns. Highest score wins.'],
+  rps:['Two rivals. Five rounds. Lock in a secret move.','Rock beats scissors. Scissors beat paper. Paper beats rock.','Each win earns one point. Matching moves draw. Most points wins; equal scores share the crown.'],
+  word:['Take turns guessing one letter. You get twenty seconds per turn.','Each revealed letter earns 10 points. Finish a word for 30 bonus points.','Six wrong guesses end a word. After five words, the highest score wins.'],
+  react:['Five rounds. Wait for the pad to turn green, then tap as fast as you can. Online, everyone races at their own pace.','Your points are 1000 minus your reaction time in milliseconds, so 300 ms scores 700.','Tap early and you score zero for that round. Highest total wins.'],
+  memory:['Sixteen face-down cards hide eight pairs. Flip two on your turn.','A match earns 10 points and another turn. A miss passes the turn.','Clear the board. Most points wins; equal scores share the crown.'],
+  shoot:['Online, everyone plays at the same time for fifteen seconds. On one screen, players take turns.','Tap targets before they vanish: 🎯 is +10, ⭐ is +30, and 💣 costs 15.','Highest total wins. Equal scores share the crown.'],
+  whack:['Online, everyone plays at the same time for twenty seconds. On one screen, players take turns.','Whack moles as they pop up: 🐹 is +10, 🐲 is +30, and 🐝 costs 15.','Only two holes are live at a time. Most points wins.'],
+  math:['Five arithmetic questions each. Ten seconds per question.','Correct answers earn 100 points, plus up to 100 for speed.','No calculators. Highest score wins.'],
+  ttt:['Two rivals, three rounds. ❌ and ⭕ take turns on a 3×3 grid.','Three in a row wins the round and earns a point.','The starting player alternates each round. Most points wins; equal scores share the crown.']
+};
+function how(){
+  return `<div class="stage" style="max-width:1000px"><div class="mono">How to play</div><h1 style="font-size:clamp(40px,7vw,72px)">House rules.</h1>
+  <p style="color:var(--mute)">Friendly competition. Unfriendly levels of confidence.</p>
+  <div class="rules">${Object.entries(GAMES).map(([k,g])=>`<div class="panel"><div class="mono">${g.art} ${g.players} · ${g.time}</div><h3>${g.name}</h3><ol>${RULES[k].map(r=>`<li>${r}</li>`).join('')}</ol></div>`).join('')}</div>
+  <div style="margin-top:28px"><button class="btn" onclick="go('home')">Let's play →</button></div></div>`;
+}
+function joinRoom(){ go('join'); }
+function join(){
+  return `<div class="stage"><div class="panel center"><div class="mono">Got an invite?</div><h2 style="font-size:34px;margin:8px 0">Join a room</h2>
+  <p style="color:var(--mute);margin-bottom:20px">Enter the 4-letter code your friend shared.</p>
+  <input id="joincode" aria-label="Four-letter room code" maxlength="4" autocomplete="off" placeholder="ABCD" style="width:220px;text-align:center;background:#0e1110;border:1px solid var(--line);border-radius:14px;padding:14px;color:var(--lime);font:700 38px 'JetBrains Mono';letter-spacing:.2em;text-transform:uppercase;outline:none" oninput="this.value=this.value.replace(/[^a-z]/gi,'').toUpperCase()" onkeydown="if(event.key==='Enter')doJoin()">
+  <input id="joinname" aria-label="Your nickname" maxlength="14" autocomplete="off" placeholder="Your nickname" value="${esc(myName())}" oninput="setName(this.value)" style="display:block;margin:14px auto 0;width:220px;text-align:center;background:#0e1110;border:1px solid var(--line);border-radius:12px;padding:10px 14px;color:var(--text);outline:none">
+  <p id="joinerr" class="mono" style="margin:12px 0;min-height:16px;color:#ff7a7a"></p>
+  <div class="row" style="justify-content:center"><button class="btn" onclick="doJoin()">Join →</button><button class="btn ghost" onclick="go('home')">Back</button></div>
+  <p class="mono" style="margin-top:18px">No account needed. Ask the host for their code.</p></div></div>`;
+}
+function doJoin(){
+  const nm = $('#joinname'); if(nm) setName(nm.value);
+  const c = $('#joincode').value.trim().toUpperCase(), err = $('#joinerr');
+  if(c.length!==4){ err.textContent='Room codes are 4 letters.'; return; }
+  if(typeof Peer==='undefined'){ err.textContent='Could not load the connection library. Check your network and reload.'; return; }
+  err.textContent='Looking for room '+c+'…';
+  dropPeer(); clearTimeout(joinWait);
+  const p = new Peer(peerOpts()); PEER = p; let tries = 0, seen = false;
+  const say = msg => { const e=$('#joinerr'); if(e) e.textContent=msg; };
+  const retry = msg => { const e=$('#joinerr'); if(e) e.innerHTML = esc(msg)+' <button class="pill" style="margin-top:10px" onclick="doJoin()">Try again ↻</button>'; };
+  const fail = msg => { clearTimeout(joinWait); retry(msg); if(PEER===p) dropPeer(); };
+  const attempt = () => {
+    if(PEER!==p) return;
+    const conn = p.connect('rivalry-'+c, {reliable:true});
+    conn.on('open', ()=>{ seen = false; GCONN = conn; conn.send({t:'join',name:myName()}); });
+    conn.on('data', m=>guestMsg(m,c,fail));
+    conn.on('close', ()=>guestGone('Disconnected from the room'));
+  };
+  /* The host may still be registering with the signalling server, so retry before giving up. */
+  joinWait = setTimeout(()=>fail(seen ? 'Could not connect to room '+c+'. Some mobile networks block direct connections: try Wi-Fi or switch networks, then retry.' : 'No open room '+c+' found. Check the code and try again.'), 25000);
+  p.on('error', e=>{
+    if(PEER!==p) return;
+    if(e.type==='peer-unavailable'){
+      seen = true;
+      if(++tries<5){ say('Looking for room '+c+'… ('+tries+')'); setTimeout(attempt, 1500); }
+      else fail('No open room '+c+' found. Check the code and try again.');
+    } else fail('Could not connect. Check your network, then retry.');
+  });
+  p.on('disconnected', ()=>{ if(PEER===p && !p.destroyed) try{ p.reconnect(); }catch(e){} });
+  p.on('open', id=>{ ME = id; attempt(); });
+}
+function guestMsg(m,c,fail){
+  if(m.t==='welcome'){ clearTimeout(joinWait); enterRoom(c); }
+  else if(m.t==='denied') fail(m.why);
+  else if(S.role==='guest' && m.t==='state'){ const was = S.screen; Object.assign(S,m.st); if(m.st.screen==='results' && was!=='results') recordMine(); render();
+    if(S.focusName && S.screen==='lobby'){ const n=$('#lobbyname'); if(n){ S.focusName=false; n.focus(); n.select(); } } }
+  else if(S.role==='guest' && m.t==='closed') guestGone('The host closed the room');
+}
+const SITE_URL = () => location.origin + location.pathname;
+const inviteUrl = () => SITE_URL() + '?room=' + S.room;
+const waLink = t => 'https://wa.me/?text=' + encodeURIComponent(t);
+const inviteText = () => 'Join my VersusFun room for ' + GAMES[S.game].name + '! Code: ' + S.room + ' ' + inviteUrl();
+function shareText(){
+  const me = S.role==='guest' ? S.players.findIndex(p=>p.remote===ME) : S.players.findIndex(p=>!p.bot && !p.remote);
+  const r = S.players.map((p,i)=>({p,i})).sort((a,b)=>b.p.score-a.p.score), top = r[0], name = GAMES[S.game].name;
+  if(r.length>1 && r[1].p.score===top.p.score) return '🤝 Dead heat at '+name+' on VersusFun: '+top.p.score+' each. Rematch? '+SITE_URL();
+  if(me===top.i) return '🏆 I beat '+r[1].p.name+' '+top.p.score+'–'+r[1].p.score+' at '+name+' on VersusFun! Think you can do better? '+SITE_URL();
+  const mine = S.players[me];
+  return mine ? '😤 '+top.p.name+' beat me '+top.p.score+'–'+mine.score+' at '+name+' on VersusFun. Rematch? '+SITE_URL() : '🏆 '+top.p.name+' won '+name+' on VersusFun with '+top.p.score+'! '+SITE_URL();
+}
+function shareResult(){
+  const t = shareText();
+  if(navigator.share) navigator.share({text:t}).catch(()=>{}); else window.open(waLink(t),'_blank','noopener');
+}
+function renameMe(v){ v = String(v).trim().slice(0,14); if(!v) return; setName(v); send({t:'rename',name:v}); }
+function guestGone(msg){ if(S.role!=='guest') return; dropPeer(); S.role=null; S.room=''; toast(msg); ORIG.go('home'); }
+function enterRoom(c){
+  clearAll(); S.mode='online'; S.role='guest'; S.room=c; S.players=[]; S.g=null; S.screen='lobby'; render(); toast('Joined room '+c);
+  try{ history.replaceState(null,'',location.pathname); }catch(e){}
+}
+
+/* ---------- home ---------- */
+function home(){
+  return `
+  <div class="sec"><div><div class="mono">01 / The lineup</div><h2>Pick a game and start a room.</h2></div>
+    <button type="button" class="mono" style="cursor:pointer" onclick="S.game=rnd(Object.keys(GAMES));render();toast('Picked: '+GAMES[S.game].name)">⤨ Surprise me</button></div>
+  <div class="cards">
+    ${Object.entries(GAMES).map(([k,g])=>`
+    <button class="card g-${k} ${S.game===k?'sel':''}" onclick="S.game='${k}';render()">
+      <div class="art"><b>${g.tag}</b><span>${g.art}</span><div class="tick">✓</div></div>
+      <div class="body"><div class="mono">${g.kicker}</div><h3>${g.name}</h3><p>${g.blurb}</p>
+      <div class="meta"><span class="mono">☺ ${g.players}</span><span class="mono">◷ ${g.time}</span></div></div>
+    </button>`).join('')}
+  </div>
+  <div class="sec"><div><div class="mono">02 / Get the gang together</div><h2>Who's playing?</h2></div></div>
+  <div class="gang">
+    <div>
+      <div class="seg"><button class="${S.mode==='online'?'on':''}" onclick="S.mode='online';render()">Online with friends</button><button class="${S.mode==='local'?'on':''}" onclick="S.mode='local';render()">One screen</button></div>
+      <p style="color:var(--mute);max-width:340px">${S.mode==='online'?'Different places. Same room. Invite your favorite rivals.':'One device, passed around the couch. No hiding your face.'}</p>
+      <div style="margin-top:14px"><div class="mono" style="margin-bottom:6px">Your nickname</div><input id="myname" aria-label="Your nickname" maxlength="14" autocomplete="off" placeholder="Pick a name" value="${esc(myName())}" oninput="setName(this.value)" style="width:220px;background:#0e1110;border:1px solid var(--line);border-radius:12px;padding:10px 14px;color:var(--text);outline:none"></div>
+    </div>
+    <div style="text-align:right">
+      <button class="btn" onclick="startLobby()">${S.mode==='online'?'Create a room':'Set up players'} →</button>
+      <p class="mono" style="margin:10px 0">No sign-ups. No downloads. Just play.</p>
+      <div class="avs" style="justify-content:flex-end">${EMOJI.slice(0,3).map(e=>`<span>${e}</span>`).join('')}</div>
+    </div>
+  </div>`;
+}
+
+/* ---------- lobby ---------- */
+function startLobby(){
+  clearAll();
+  const need = GAMES[S.game].min;
+  S.role = S.mode==='online' ? 'host' : null;
+  S.room = newCode();
+  USED = {}; S.board = []; S.hadGuests = false;
+  S.players = [{name:myName()||'You',emoji:EMOJI[0],bot:false}];
+  if(S.mode==='local') S.players.push({name:'Player 2',emoji:EMOJI[1],bot:false});
+  S.screen='lobby'; render();
+  if(S.role==='host') openHost(); else dropPeer();
+  if(S.mode==='online' && need>1){ later(()=>{ addBot(); },1200); }
+}
+function addBot(){
+  const max = GAMES[S.game].max;
+  if(S.screen!=='lobby' || S.players.length>=max) return;
+  const name = BOTS.filter(b=>!S.players.some(p=>p.name===b))[0] || 'Bot';
+  S.players.push({name,emoji:EMOJI[S.players.length%8],bot:true}); render();
+}
+function lobby(){
+  const g = GAMES[S.game], n = S.players.length, ok = n>=g.min;
+  return `<div class="stage"><div class="panel">
+    <div class="mono">${g.name} · ${S.mode==='online'?'Online room':'One screen'}</div>
+    ${S.mode==='online'?`<div class="row" style="justify-content:space-between;margin-top:10px"><div><div class="mono">Room code</div><div class="code">${S.room}</div></div>
+      <button class="pill" onclick="navigator.clipboard&&navigator.clipboard.writeText(inviteUrl());toast('Invite link copied')">Copy invite ⧉</button></div>
+      <div class="row" style="margin-top:10px"><a class="btn" style="background:#25d366;text-decoration:none;font-size:15px;padding:11px 18px" target="_blank" rel="noopener" href="${waLink(inviteText())}">Invite on WhatsApp</a></div>
+      <p style="color:var(--mute);font-size:14px">Share the code or invite link. Anyone with it can join, or add bot friends.</p>`:`<h2 style="font-size:30px;margin-top:8px">Who's at the couch?</h2>`}
+    ${S.role==='guest'?`<div style="margin-top:14px"><div class="mono" style="margin-bottom:6px">Your nickname</div><input id="lobbyname" aria-label="Your nickname" maxlength="14" autocomplete="off" placeholder="Pick a name" value="${esc((S.players.find(p=>p.remote===ME)||{}).name||myName())}" onchange="renameMe(this.value)" onkeydown="if(event.key==='Enter')this.blur()" style="width:220px;background:#0e1110;border:1px solid var(--line);border-radius:12px;padding:10px 14px;color:var(--text);outline:none"></div>`:''}
+    <div class="plist">${S.players.map((p,i)=>`
+      <div class="pl"><span class="av">${p.emoji}</span>
+      ${p.bot||S.mode==='online'?`<span style="flex:1;font-size:17px">${esc(p.name)} ${p.host?'<span class="mono">host</span>':p.bot?'<span class="mono">bot</span>':p.remote?`<span class="mono">${p.remote===ME?'you':'friend'}</span>`:`<span class="mono">${S.role==='guest'?'host':'host'}</span>`}</span>`:`<input aria-label="Player ${i+1} name" value="${esc(p.name)}" maxlength="14" oninput="S.players[${i}].name=this.value||'Player'">`}
+      ${S.role!=='guest'&&i>0&&(p.bot||p.remote||S.mode==='local')?`<button type="button" class="x" aria-label="Remove ${esc(p.name)}" onclick="S.players.splice(${i},1);render()">✕</button>`:''}</div>`).join('')}</div>
+    <div class="row" style="flex-wrap:wrap">
+      ${n<g.max?`<button class="btn ghost" onclick="${S.mode==='online'?'addBot()':`S.players.push({name:'Player '+(S.players.length+1),emoji:EMOJI[S.players.length%8],bot:false});render()`}">+ ${S.mode==='online'?'Add bot friend':'Add player'}</button>`:''}
+      <button class="btn" ${ok?'':'disabled'} onclick="startGame()">Start game →</button>
+      <button class="btn ghost" onclick="go('home')">Back</button>
+    </div>
+    ${ok?'':`<p class="mono" style="margin-top:12px">Need at least ${g.min} players</p>`}
+  </div>${boardHTML()}</div>`;
+}
+
+/* ---------- game dispatcher ---------- */
+function startGame(){
+  clearAll();
+  S.players.forEach(p=>p.score=0);
+  if(S.game==='trivia' && S.mode!=='online'){ const nq = NQ(), all = draw('trivia', QUIZ, nq*S.players.length); S.g = {qs:S.players.map((_,i)=>all.slice(i*nq,i*nq+nq)), i:0, turn:0, last:null, phase:'pass'}; }
+  if(S.game==='rps') S.g = {wins:[0,0], round:1, picks:[null,null], turn:0, phase:'pass', last:null};
+  if(S.game==='word') S.g = {words:draw('word', WORDS, 5), i:0, guessed:[], wrong:0, turn:0, msg:''};
+  if(S.game==='react') S.g = {round:1, turn:0, phase:'pass', ms:0, early:false, pts:0};
+  if(S.game==='memory'){ const n = S.players.length, pairs = MEM_PAIRS[Math.min(Math.max(n,2),8)], e = shuffle(MEM_EMOJI).slice(0,pairs); S.g = {cards:shuffle([...e,...e]).map(x=>({e:x,up:false,done:false})), first:null, lock:false, turn:0, seen:[], msg:''}; }
+  S.rk = '';
+  if((S.game==='shoot'||S.game==='whack'||S.game==='react') && S.mode==='online') return psimStart();
+  if(S.game==='shoot'||S.game==='whack') S.g = {turn:0, phase:'pass', targets:[], nid:0, hits:0, pts:0, el:0, t0:0};
+  if(S.game==='math' && S.mode!=='online') S.g = {qs:S.players.map(()=>Array.from({length:NQ()},uniqueMath)), i:0, turn:0, last:null, phase:'pass'};
+  if((S.game==='trivia'||S.game==='math') && S.mode==='online'){
+    const qs = S.game==='trivia' ? draw('trivia', QUIZ, NQ()) : Array.from({length:NQ()},uniqueMath);
+    S.g = {sim:true, qs, pi:S.players.map(()=>0), ph:S.players.map(()=>'ask'), t0:[], last:[], turn:0, i:0};
+    S.players.forEach((_,i)=>simBegin(i));
+  }
+  if(S.game==='ttt') S.g = {b:Array(9).fill(''), turn:0, round:1, phase:'play', win:null};
+  S.screen='game'; render(); afterRender();
+}
+function scoreBar(turn){
+  return `<div class="score">${S.players.map((p,i)=>`<div class="${i===turn?'turn':''}">${p.emoji} ${esc(p.name)} <b>${p.score}</b></div>`).join('')}</div>`;
+}
+function game(){ return {trivia,rps,word,react,memory,shoot:arc,whack:arc,math:trivia,ttt}[S.game](); }
+function afterRender(){ if(S.screen!=='game') return; ({trivia:triviaNext,rps:rpsNext,word:wordNext,react:reactNext,memory:memoryNext,shoot:arcNext,whack:arcNext,math:triviaNext,ttt:tttNext})[S.game](); }
+
+/* ---------- trivia ---------- */
+const TIME = 20, tlim = () => S.game==='math' ? 10 : TIME, NQ = () => S.game==='trivia' ? 10 : 5;
+function trivia(){
+  if(S.g.sim) return triviaSim();
+  const g = S.g, p = S.players[g.turn], cur = g.cur || (g.qs && g.qs[g.turn][g.i]);
+  if(p.bot || !mine(p) || !cur) return waitView(scoreBar(g.turn), p, g.phase==='reveal' ? 'has answered' : p.bot ? 'is thinking…' : 'is answering…');
+  const [q,opts,right] = cur;
+  const hdr = `<div class="mono">Question ${g.i+1} / ${NQ()} · ${p.emoji} ${esc(p.name)}</div>`;
+  if(g.phase==='pass') return `<div class="stage"><div class="panel center">${scoreBar(g.turn)}<div class="mono">Question ${g.i+1} / ${NQ()}</div>
+    <div class="big pop">${p.emoji}</div><h2>${esc(p.name)}, you're up</h2><p style="color:var(--mute);margin:8px 0 20px">Pass the screen, then tap ready.</p>
+    <button class="btn" onclick="S.g.phase='ask';S.g.t0=Date.now();render();afterRender()">I'm ready →</button></div></div>`;
+  if(g.phase==='ask') return `<div class="stage"><div class="panel">${scoreBar(g.turn)}<div class="bar"><i style="animation-duration:${tlim()}s"></i></div>
+    ${hdr}<div class="q">${esc(q)}</div>
+    <div class="opts">${opts.map((o,k)=>`<button class="opt" ${p.bot?'disabled':''} onclick="answer(${k})">${esc(o)}</button>`).join('')}</div>
+    ${p.bot?'<p class="mono" style="margin-top:14px">thinking…</p>':''}</div></div>`;
+  const L = g.last, lastOne = g.i===NQ()-1 && g.turn===S.players.length-1;
+  if(S.role!=='guest' && S.players.filter(x=>!x.bot && !x.remote).length>1)  /* several people share this screen: no question or answer on show */
+    return `<div class="stage"><div class="panel center">${scoreBar(g.turn)}<div class="big pop">${L.k<0?'⏱':L.ok?'✅':'❌'}</div>
+    <h2>${L.k<0?'Out of time!':L.ok?`Correct! +${L.pts}`:'Not quite.'}</h2><p class="mono" style="margin:10px 0 18px">Answers stay hidden. Pass the device on.</p>
+    <button class="btn" onclick="triviaAdvance()">${lastOne?'See results →':'Continue →'}</button></div></div>`;
+  return `<div class="stage"><div class="panel">${scoreBar(g.turn)}${hdr}<div class="q">${esc(q)}</div>
+    <div class="opts">${opts.map((o,k)=>`<button class="opt ${k===right?'ok':(k===L.k?'bad':'')}" disabled>${esc(o)}</button>`).join('')}</div>
+    <p style="margin:18px 0;font-size:20px">${L.k<0?'⏱ Out of time!':L.ok?`✅ Correct! +${L.pts}`:'❌ Not quite.'}</p>
+    <button class="btn" onclick="triviaAdvance()">${lastOne?'See results →':'Continue →'}</button></div></div>`;
+}
+function triviaNext(){
+  if(S.g.sim) return;
+  const g = S.g, p = S.players[g.turn];
+  if(g.phase==='pass'){ if(p.bot || multi() || S.players.filter(x=>!x.bot).length===1){ g.phase='ask'; g.t0=Date.now(); render(); afterRender(); } return; }
+  if(g.phase==='reveal'){ if(p.bot) later(triviaAdvance,1500); else if(p.remote) later(()=>ORIG.triviaAdvance(),5000); return; }
+  if(p.bot) later(()=>answer(Math.random()<.65?g.qs[g.turn][g.i][2]:Math.floor(Math.random()*4)), 900+Math.random()*2200);
+  later(()=>{ if(S.g===g && g.phase==='ask') ORIG.answer(-1); }, tlim()*1000+50);
+}
+function answer(k){
+  if(S.g && S.g.sim) return simAnswer(simIdx(),+k);
+  const g = S.g; if(g.phase!=='ask') return;
+  const left = Math.max(0, tlim() - (Date.now()-g.t0)/1000), ok = k===g.qs[g.turn][g.i][2], pts = ok ? 100+Math.round(left/tlim()*100) : 0;
+  S.players[g.turn].score += pts; g.last = {k,ok,pts}; g.phase='reveal'; clearAll();
+  render(); afterRender();
+}
+function triviaAdvance(){
+  if(S.g && S.g.sim) return simAdvance(simIdx());
+  const g = S.g; if(g.phase!=='reveal') return; clearAll();
+  if(++g.turn>=S.players.length){ g.turn=0; g.i++; }
+  if(g.i>=NQ()) return finish();
+  g.phase='pass'; render(); afterRender();
+}
+
+/* ---------- trivia / math, online: everyone answers at the same time, at their own pace ---------- */
+const simIdx = () => S.role==='guest' ? S.players.findIndex(p=>p.remote===ME) : S.players.findIndex(p=>!p.bot && !p.remote);
+function simBegin(p){
+  const g = S.g, i = g.pi[p], live = () => S.g===g && g.pi[p]===i;
+  g.ph[p] = 'ask'; g.t0[p] = Date.now();
+  later(()=>{ if(live() && g.ph[p]==='ask') simAnswer(p,-1); }, tlim()*1000+50);
+  if(S.players[p].bot) later(()=>{ if(live() && g.ph[p]==='ask') simAnswer(p, Math.random()<.65 ? g.qs[i][2] : Math.floor(Math.random()*4)); }, 900+Math.random()*2200);
+}
+function simAnswer(p,k){
+  const g = S.g; if(!g || !g.sim || S.screen!=='game' || p<0 || g.ph[p]!=='ask') return;
+  const i = g.pi[p], q = g.qs[i], left = Math.max(0, tlim()-(Date.now()-g.t0[p])/1000), ok = k===q[2], pts = ok ? 100+Math.round(left/tlim()*100) : 0;
+  S.players[p].score += pts; g.last[p] = {k,ok,pts}; g.ph[p] = 'reveal';
+  later(()=>{ if(S.g===g && g.pi[p]===i && g.ph[p]==='reveal') simAdvance(p); }, S.players[p].bot ? 1500 : 5000);
+  render();
+}
+function simAdvance(p){
+  const g = S.g; if(!g || !g.sim || S.screen!=='game' || p<0 || g.ph[p]!=='reveal') return;
+  if(++g.pi[p]>=NQ()){ g.ph[p] = 'done'; if(g.ph.every(x=>x==='done')) return finish(); return render(); }
+  simBegin(p); render();
+}
+function triviaSim(){
+  const g = S.g, me = simIdx(), n = S.players.length, guest = S.role==='guest';
+  const ph = guest ? (g.mine && g.mine.ph) : g.ph[me], done = g.ph.filter(x=>x==='done').length;
+  if(me<0 || !ph || ph==='done'){
+    const r = S.players.map((p,i)=>({p,i})).sort((a,b)=>b.p.score-a.p.score);
+    return `<div class="stage"><div class="panel center"><div class="mono">${GAMES[S.game].name} · You're done</div><div class="big pop">🏁</div>
+      <h2>Waiting for the others…</h2><p class="mono" style="margin:8px 0 4px">${done} / ${n} finished</p>
+      <div class="rank" style="text-align:left">${r.map(({p,i},k)=>`<div class="pl"><span class="mono">${k+1}</span><span class="av">${p.emoji}</span><span style="flex:1">${esc(p.name)}${g.ph[i]==='done'?'':' <span class="mono">answering…</span>'}</span><b style="color:var(--lime);font-family:'JetBrains Mono'">${p.score}</b></div>`).join('')}</div></div></div>`;
+  }
+  const i = guest ? g.mine.i : g.pi[me], cur = guest ? g.cur : g.qs[i];
+  if(!cur) return `<div class="stage"><div class="panel center"><h2>Loading…</h2></div></div>`;
+  const [q,opts,right] = cur, L = guest ? g.mine.last : g.last[me], el = guest ? g.mine.el : (Date.now()-g.t0[me])/1000;
+  const hdr = `<div class="mono">Question ${i+1} / ${NQ()} · ${done} / ${n} finished</div>`;
+  if(ph==='ask') return `<div class="stage"><div class="panel">${scoreBar(-1)}<div class="bar"><i style="animation-duration:${tlim()}s;animation-delay:-${Math.max(0,el).toFixed(2)}s"></i></div>
+    ${hdr}<div class="q">${esc(q)}</div><div class="opts">${opts.map((o,k)=>`<button class="opt" onclick="answer(${k})">${esc(o)}</button>`).join('')}</div></div></div>`;
+  return `<div class="stage"><div class="panel">${scoreBar(-1)}${hdr}<div class="q">${esc(q)}</div>
+    <div class="opts">${opts.map((o,k)=>`<button class="opt ${k===right?'ok':(L&&k===L.k?'bad':'')}" disabled>${esc(o)}</button>`).join('')}</div>
+    <p style="margin:18px 0;font-size:20px">${!L||L.k<0?'⏱ Out of time!':L.ok?`✅ Correct! +${L.pts}`:'❌ Not quite.'}</p>
+    <button class="btn" onclick="triviaAdvance()">${i>=NQ()-1?'Finish →':'Continue →'}</button></div></div>`;
+}
+
+/* ---------- rock paper scissors ---------- */
+const HANDS = ['✊','✋','✌️'], HN = ['Rock','Paper','Scissors'];
+function rps(){
+  const g = S.g, [a,b] = S.players;
+  const head = `<div class="score">${S.players.map((p,i)=>`<div class="${i===g.turn&&g.phase!=='reveal'?'turn':''}">${p.emoji} ${esc(p.name)} <b>${g.wins[i]}</b></div>`).join('')}<div>Round <b>${g.round}</b> / 5</div></div>`;
+  if((g.phase==='pass'||g.phase==='pick') && !mine(S.players[g.turn])) return waitView(head, S.players[g.turn], 'is choosing…');
+  if(g.phase==='pass') return `<div class="stage"><div class="panel center">${head}<div class="big pop">${S.players[g.turn].emoji}</div><h2>${esc(S.players[g.turn].name)}, make your move</h2><p style="color:var(--mute);margin:8px 0 20px">Don't let anyone peek.</p>
+    <button class="btn" onclick="S.g.phase='pick';render();afterRender()">Ready →</button></div></div>`;
+  if(g.phase==='pick') return `<div class="stage"><div class="panel center">${head}<h2>${esc(S.players[g.turn].name)}: pick one</h2>
+    <div class="rpsrow">${HANDS.map((h,i)=>`<button class="rpsbtn" onclick="rpsPick(${i})" title="${HN[i]}">${h}</button>`).join('')}</div></div></div>`;
+  const [x,y] = g.picks, res = g.last;
+  const msg = res===-1 ? 'Draw! Go again.' : `${esc(S.players[res].name)} takes the round!`;
+  const over = g.round>=5;
+  return `<div class="stage"><div class="panel center">${head}<div class="vs pop"><div>${HANDS[x]}<small>${esc(a.name)}</small></div><span style="font-size:28px;color:var(--mute)">VS</span><div style="transform:scaleX(-1)">${HANDS[y]}</div></div>
+    <p style="font-size:22px;margin:-30px 0 20px"><small style="display:block;color:var(--mute);font-size:14px;margin-bottom:6px">${esc(b.name)} ↑</small>${msg}</p>
+    <button class="btn" onclick="rpsAdvance()">${over?'See results →':'Next round →'}</button></div></div>`;
+}
+function rpsNext(){
+  const g = S.g;
+  if(multi() && g.phase==='pass'){ g.phase='pick'; render(); }
+  if(S.players[g.turn].remote && g.phase==='pick'){ const t=g.turn, r=g.round; later(()=>{ if(S.g===g && g.round===r && g.turn===t && g.phase==='pick') ORIG.rpsPick(Math.floor(Math.random()*3)); }, 20000); }
+  if(S.players[g.turn].bot && (g.phase==='pass'||g.phase==='pick')) { g.phase='pick'; later(()=>rpsPick(Math.floor(Math.random()*3)),700); }
+}
+function rpsPick(i){
+  const g = S.g; g.picks[g.turn]=i;
+  if(g.turn===0){ g.turn=1; g.phase='pass'; }
+  else {
+    const [x,y]=g.picks; g.last = x===y ? -1 : ((x-y+3)%3===1 ? 0 : 1);
+    if(g.last>=0){ g.wins[g.last]++; S.players[g.last].score++; }
+    g.phase='reveal';
+  }
+  render(); afterRender();
+}
+function rpsAdvance(){
+  const g = S.g; if(g.phase!=='reveal') return; if(g.round>=5) return finish();
+  g.round++;
+  g.picks=[null,null]; g.turn=0; g.phase='pass'; render(); afterRender();
+}
+
+/* ---------- secret word ---------- */
+const MAXWRONG = 6, WTIME = 20;
+function word(){
+  const g = S.g, v = wv(g), hint = v.hint, p = S.players[g.turn], done = v.done, dead = v.dead;
+  const shown = v.shown.map(c=>`<span>${c}</span>`).join('');
+  return `<div class="stage"><div class="panel center">${scoreBar(done||dead?-1:g.turn)}
+    ${done||dead?'':`<div class="bar"><i style="animation-duration:${WTIME}s"></i></div>`}<div class="mono">Word ${g.i+1} / ${v.n} · Clue</div><h2 style="font-size:26px;margin:6px 0">${esc(hint)}</h2>
+    <div class="word ${done?'pop':''}">${shown}</div>
+    <div class="hearts">${'❤️'.repeat(MAXWRONG-g.wrong)}${'🖤'.repeat(g.wrong)}</div>
+    <p class="mono" style="margin:12px 0">${esc(g.msg)}</p>
+    ${done||dead?`<button class="btn" onclick="wordAdvance()">${g.i+1<v.n?'Next word →':'See results →'}</button>`:
+    `<p style="margin-bottom:12px">${p.emoji} <b>${esc(p.name)}</b>'s turn${p.bot?' …':''}</p>
+    <div class="keys">${[...'abcdefghijklmnopqrstuvwxyz'].map(c=>`<button ${g.guessed.includes(c)||p.bot||!mine(p)?'disabled':''} class="${g.guessed.includes(c)?(v.hits.includes(c)?'hit':'miss'):''}" onclick="guess('${c}')">${c}</button>`).join('')}</div>`}
+  </div></div>`;
+}
+function wordNext(){
+  const g = S.g, w = g.words[g.i][0], i0 = g.i;
+  if([...w].every(c=>g.guessed.includes(c))||g.wrong>=MAXWRONG) return;
+  later(()=>{ if(S.g!==g||g.i!==i0) return; g.msg = `${S.players[g.turn].name} ran out of time`; g.turn=(g.turn+1)%S.players.length; render(); afterRender(); }, WTIME*1000);
+  if(!S.players[g.turn].bot) return;
+  later(()=>{
+    const left = [...'etaoinsrhldcumfpgwybvkxjqz'].filter(c=>!g.guessed.includes(c));
+    const pick = Math.random()<.55 ? [...new Set(w)].filter(c=>!g.guessed.includes(c))[0] || left[0] : left[Math.floor(Math.random()*Math.min(6,left.length))];
+    guess(pick);
+  }, 1000);
+}
+function guess(c){
+  const g = S.g, w = g.words[g.i][0], p = S.players[g.turn]; if(g.guessed.includes(c)) return;
+  clearAll(); g.guessed.push(c);
+  const n = [...w].filter(x=>x===c).length;
+  if(n){
+    p.score += 10*n; g.msg = `${p.name} found ${n}× “${c.toUpperCase()}” +${10*n}`;
+    if([...w].every(x=>g.guessed.includes(x))){ p.score += 30; g.msg = `${p.name} finished the word! +30 bonus`; }
+  } else { g.wrong++; g.msg = `No “${c.toUpperCase()}” — turn passes`; g.turn = (g.turn+1)%S.players.length; }
+  if(g.wrong>=MAXWRONG) g.msg = `Out of lives! It was “${w.toUpperCase()}”`;
+  render(); afterRender();
+}
+function wordAdvance(){
+  const g = S.g; if(![...g.words[g.i][0]].every(c=>g.guessed.includes(c)) && g.wrong<MAXWRONG) return; clearAll(); if(++g.i>=g.words.length) return finish();
+  g.guessed=[]; g.wrong=0; g.msg=''; g.turn = g.i % S.players.length; render(); afterRender();
+}
+
+/* ---------- reaction rush ---------- */
+function react(){
+  if(S.g.psim) return reactSim();
+  const g = S.g, p = S.players[g.turn];
+  const head = scoreBar(g.turn);
+  if(!mine(p)) return waitView(head, p, g.phase==='result' ? 'finished their round' : g.phase==='pass' ? 'is getting ready…' : 'is playing…');
+  if(g.phase==='pass') return `<div class="stage"><div class="panel center">${head}<div class="mono">Round ${g.round} / 5</div><div class="big pop">${p.emoji}</div><h2>${esc(p.name)}, get ready</h2>
+    <p style="color:var(--mute);margin:8px 0 20px">Tap the pad the moment it turns green.</p><button class="btn" onclick="reactStart()">Start →</button></div></div>`;
+  if(g.phase==='wait') return `<div class="stage"><div class="panel">${head}<div class="mono">Round ${g.round} / 5 · ${p.emoji} ${esc(p.name)}</div><div class="reactpad wait" onpointerdown="reactTap()">Wait for it…</div></div></div>`;
+  if(g.phase==='go') return `<div class="stage"><div class="panel">${head}<div class="mono">Round ${g.round} / 5 · ${p.emoji} ${esc(p.name)}</div><div class="reactpad go" onpointerdown="reactTap()">TAP!</div></div></div>`;
+  const last = g.round===5 && g.turn===S.players.length-1;
+  return `<div class="stage"><div class="panel center">${head}<div class="mono">Round ${g.round} / 5 · ${p.emoji} ${esc(p.name)}</div>
+    <div class="big pop">${g.early?'🙈':'⚡'}</div><h2>${g.early?'Too early! 0 points':`${g.ms} ms · +${g.pts}`}</h2>
+    <p style="margin:20px 0"><button class="btn" onclick="reactAdvance()">${last?'See results →':'Continue →'}</button></p></div></div>`;
+}
+function reactStart(){
+  const g = S.g; if(g.phase!=='pass') return; g.phase='wait'; g.early=false; render();
+  later(()=>{ g.phase='go'; g.t0=performance.now(); render(); if(S.players[g.turn].bot) later(reactTap, 250+Math.random()*350); else if(S.players[g.turn].remote) later(()=>ORIG.reactTap(), 4000); }, 1500+Math.random()*2800);
+}
+function reactTap(){
+  const g = S.g; if(g.phase==='wait'){ clearAll(); g.early=true; g.pts=0; }
+  else if(g.phase==='go'){ g.ms = Math.round(performance.now()-g.t0); g.pts = Math.max(0,1000-g.ms); g.early=false; }
+  else return;
+  S.players[g.turn].score += g.pts; g.phase='result'; render(); afterRender();
+}
+function reactNext(){
+  if(S.g.psim) return;
+  const g = S.g, p = S.players[g.turn];
+  if(p.bot && g.phase==='pass') later(reactStart,600);
+  if(p.bot && g.phase==='result') later(reactAdvance,1400);
+  if(p.remote && g.phase==='pass') later(()=>ORIG.reactStart(), 15000);
+  if(p.remote && g.phase==='result') later(()=>ORIG.reactAdvance(), 4000);
+}
+function reactAdvance(){
+  const g = S.g; if(g.phase!=='result') return; clearAll();
+  if(++g.turn>=S.players.length){ g.turn=0; g.round++; }
+  if(g.round>5) return finish();
+  g.phase='pass'; render(); afterRender();
+}
+
+/* ---------- memory match ---------- */
+const MEM_EMOJI = ['🍕','🚀','🐙','🎸','🌵','🦄','🍩','👻','🐱','🌈','⚽','🍎','🎮','🚗','🌻','🍔','🐢','🦋','🎧','🍦','⭐','🔥','🎲','🍇'];
+const MEM_PAIRS = {2:8,3:10,4:12,5:15,6:18,7:21,8:24};  /* 16 → 48 tiles as the room grows */
+function memGrid(n){ const cols = n<=16?4:n<=20?5:6; return `grid-template-columns:repeat(${cols},1fr);max-width:${cols*76}px;font-size:${cols>4?'28px':'40px'}`; }
+function memory(){
+  const g = S.g, p = S.players[g.turn];
+  return `<div class="stage"><div class="panel center">${scoreBar(g.turn)}<p style="margin-bottom:14px">${p.emoji} <b>${esc(p.name)}</b>'s turn${p.bot?' …':''}</p>
+    <div class="mem" style="${memGrid(g.cards.length)}">${g.cards.map((c,i)=>`<button class="${c.done?'done':c.up?'up':''}" ${p.bot||!mine(p)||c.up||c.done?'disabled':''} onclick="flip(${i})">${c.up||c.done?c.e:'?'}</button>`).join('')}</div>
+    <p class="mono" style="margin-top:16px">${esc(g.msg)}</p></div></div>`;
+}
+function flip(i){
+  const g = S.g, c = g.cards[i]; if(g.lock||c.up||c.done) return;
+  c.up = true; if(!g.seen.includes(i)) g.seen.push(i);
+  const p = S.players[g.turn];
+  if(g.first===null){ g.first=i; g.msg=''; return render(), afterRender(); }
+  const f = g.cards[g.first];
+  if(f.e===c.e){
+    f.done=c.done=true; p.score+=10; g.first=null; g.msg=`${p.name} found a pair! +10`;
+    if(g.cards.every(x=>x.done)){ render(); return later(finish,900); }
+    return render(), afterRender();
+  }
+  g.lock=true; g.msg='No match…'; const a=g.first; render();
+  later(()=>{ g.cards[a].up=c.up=false; g.first=null; g.lock=false; g.turn=(g.turn+1)%S.players.length; g.msg=''; render(); afterRender(); },1000);
+}
+function memoryNext(){
+  const g = S.g; if(g.lock||!S.players[g.turn].bot) return;
+  later(()=>{
+    const open = g.cards.map((c,i)=>i).filter(i=>!g.cards[i].up&&!g.cards[i].done);
+    let pick = null;
+    if(Math.random()<.7){
+      if(g.first===null){ const k = g.seen.find(a=>!g.cards[a].done&&g.seen.some(b=>b!==a&&!g.cards[b].done&&g.cards[b].e===g.cards[a].e)); if(k!==undefined) pick=k; }
+      else pick = g.seen.find(b=>b!==g.first&&!g.cards[b].done&&!g.cards[b].up&&g.cards[b].e===g.cards[g.first].e);
+    }
+    if(pick===null||pick===undefined) pick = rnd(open);
+    flip(pick);
+  }, 800);
+}
+
+/* ---------- arcade: target shoot + whack-a-mole ---------- */
+const ARC = {
+  shoot:{T:15,max:4,life:1500,gap:550,art:'🎯',noun:'targets',how:'Tap targets before they vanish. 🎯 +10 · ⭐ +30 · 💣 −15. Fifteen seconds.'},
+  whack:{T:20,max:2,life:1200,gap:600,art:'🔨',noun:'moles',how:'Whack moles as they pop up. 🐹 +10 · 🐲 +30 · 🐝 −15. Twenty seconds.'}
+};
+const isArc = () => S.screen==='game' && (S.game==='shoot' || S.game==='whack') && S.g && S.g.targets;
+function arc(){
+  if(S.g.psim) return arcSim();
+  const g = S.g, p = S.players[g.turn], W = ARC[S.game], head = scoreBar(g.turn);
+  if(!mine(p)) return waitView(head, p, g.phase==='play' ? 'is playing…' : g.phase==='pass' ? 'is up next' : 'finished their turn');
+  if(g.phase==='pass') return `<div class="stage"><div class="panel center">${head}<div class="big pop">${p.emoji}</div><h2>${esc(p.name)}, you're up</h2>
+    <p style="color:var(--mute);margin:8px 0 20px">${W.how}</p><button class="btn" onclick="shootStart()">Start →</button></div></div>`;
+  if(g.phase==='play'){
+    if(S.role!=='guest') g.el = (Date.now()-g.t0)/1000;
+    const field = arcField(g.targets);
+    return `<div class="stage"><div class="panel">${head}<div class="bar"><i style="animation-duration:${W.T}s;animation-delay:-${(g.el||0).toFixed(2)}s"></i></div>
+      <div class="mono" style="margin-bottom:12px">${p.emoji} ${esc(p.name)} · ${g.hits} hit · ${g.pts} pts</div>${field}</div></div>`;
+  }
+  return `<div class="stage"><div class="panel center">${head}<div class="big pop">${W.art}</div><h2>${esc(p.name)}: ${g.pts} points</h2>
+    <p style="color:var(--mute);margin:8px 0 20px">${g.hits} ${W.noun} hit</p>
+    <button class="btn" onclick="shootAdvance()">${g.turn===S.players.length-1?'See results →':'Next player →'}</button></div></div>`;
+}
+function arcField(targets){
+  return S.game==='shoot'
+    ? `<div class="arena">${targets.map(t=>`<button class="tgt" style="left:${t.x.toFixed(1)}%;top:${t.y.toFixed(1)}%" onpointerdown="shot(${t.id})">${t.e}</button>`).join('')}</div>`
+    : `<div class="holes">${Array.from({length:9},(_,h)=>{ const t = targets.find(x=>x.h===h); return t ? `<button class="hole" onpointerdown="shot(${t.id})">${t.e}</button>` : '<div class="hole"></div>'; }).join('')}</div>`;
+}
+function mkTarget(g){ /* g: the list of targets currently live for this player */
+  const r = Math.random();
+  if(S.game==='shoot') return Object.assign({x:10+Math.random()*80, y:14+Math.random()*72}, r<.12?{e:'⭐',v:30}:r<.3?{e:'💣',v:-15}:{e:'🎯',v:10});
+  const used = g.map(t=>t.h), free = [0,1,2,3,4,5,6,7,8].filter(h=>!used.includes(h));
+  return Object.assign({h:rnd(free)}, r<.1?{e:'🐲',v:30}:r<.28?{e:'🐝',v:-15}:{e:'🐹',v:10});
+}
+function beginArc(){
+  const g = S.g; if(!isArc() || g.phase!=='pass') return; clearAll();
+  const W = ARC[S.game], bot = S.players[g.turn].bot;
+  Object.assign(g, {phase:'play', t0:Date.now(), el:0, targets:[], hits:0, pts:0});
+  const spawn = () => {
+    if(S.g!==g || g.phase!=='play') return;
+    if(g.targets.length<W.max){
+      const t = mkTarget(g.targets); t.id = ++g.nid; g.targets.push(t);
+      later(()=>{ const i = g.targets.findIndex(x=>x.id===t.id); if(i>-1){ g.targets.splice(i,1); render(); } }, W.life);
+      if(bot && t.v>0 && Math.random()<.75) later(()=>shot(t.id), 300+Math.random()*(W.life-600));
+    }
+    render(); later(spawn, W.gap+Math.random()*300);
+  };
+  later(spawn, 400);
+  later(()=>arcEnd(g), W.T*1000);
+  render(); afterRender();
+}
+function shootStart(){ beginArc(); }
+function shot(id){
+  if(S.g && S.g.psim) return shotFor(simIdx(), id);
+  if(!isArc()) return; const g = S.g; if(g.phase!=='play') return;
+  const i = g.targets.findIndex(t=>t.id===+id); if(i<0) return;
+  const t = g.targets.splice(i,1)[0], p = S.players[g.turn], before = p.score;
+  p.score = Math.max(0, p.score+t.v); g.pts += p.score-before; g.hits++; render();
+}
+function arcEnd(g){ if(S.g!==g || g.phase!=='play') return; clearAll(); g.targets=[]; g.phase='result'; render(); afterRender(); }
+function shootAdvance(){
+  if(!isArc()) return; const g = S.g; if(g.phase!=='result') return; clearAll();
+  if(++g.turn>=S.players.length) return finish();
+  g.phase='pass'; render(); afterRender();
+}
+function arcNext(){
+  if(S.g.psim) return;
+  const g = S.g, p = S.players[g.turn];
+  if(g.phase==='pass'){ if(p.bot || multi() || S.players.filter(x=>!x.bot).length===1) beginArc(); return; }
+  if(g.phase==='result' && p.bot) later(shootAdvance, 1500);
+  if(g.phase==='result' && p.remote) later(()=>ORIG.shootAdvance(), 4000);
+}
+
+/* ---------- online: everyone plays at once (reaction rush, target shoot, whack-a-mole) ---------- */
+function psimStart(){
+  const n = S.players.length, z = () => S.players.map(()=>0);
+  if(S.game==='react'){
+    S.g = {psim:true, ph:S.players.map(()=>'wait'), pr:S.players.map(()=>1), ms:z(), pts:z(), early:S.players.map(()=>false), tg:z()};
+    S.players.forEach((_,p)=>reactBegin(p));
+  } else {
+    const g = S.g = {psim:true, phase:'ready', targets:S.players.map(()=>[]), hits:z(), pts:z(), nid:0, t0:0, el:0};
+    later(()=>{
+      if(S.g!==g) return; const W = ARC[S.game];
+      g.phase = 'play'; g.t0 = Date.now();
+      S.players.forEach((_,p)=>arcSpawn(g,p));
+      later(()=>arcSimEnd(g), W.T*1000); render();
+    }, 2500);
+  }
+  S.screen = 'game'; render();
+}
+function arcSpawn(g,p){
+  const W = ARC[S.game], list = g.targets[p];
+  const spawn = () => {
+    if(S.g!==g || g.phase!=='play') return;
+    if(list.length<W.max){
+      const t = mkTarget(list); t.id = ++g.nid; list.push(t);
+      later(()=>{ const i = list.findIndex(x=>x.id===t.id); if(i>-1){ list.splice(i,1); render(); } }, W.life);
+      if(S.players[p].bot && t.v>0 && Math.random()<.75) later(()=>shotFor(p,t.id), 300+Math.random()*(W.life-600));
+    }
+    render(); later(spawn, W.gap+Math.random()*300);
+  };
+  later(spawn, 400+Math.random()*400);
+}
+function shotFor(p,id){
+  const g = S.g; if(!g || !g.psim || g.phase!=='play' || p<0) return;
+  const list = g.targets[p], i = list.findIndex(t=>t.id===+id); if(i<0) return;
+  const t = list.splice(i,1)[0], pl = S.players[p], before = pl.score;
+  pl.score = Math.max(0, pl.score+t.v); g.pts[p] += pl.score-before; g.hits[p]++; render();
+}
+function arcSimEnd(g){
+  if(S.g!==g || g.phase!=='play') return; clearAll();
+  g.targets = g.targets.map(()=>[]); g.phase = 'over'; render(); later(finish, 1300);
+}
+function arcSim(){
+  const g = S.g, W = ARC[S.game], guest = S.role==='guest', me = simIdx(), head = scoreBar(-1);
+  if(g.phase==='ready') return `<div class="stage"><div class="panel center">${head}<div class="big pop">${W.art}</div><h2>Everyone plays at once!</h2>
+    <p style="color:var(--mute);margin:8px 0 0">${W.how}</p><p class="mono" style="margin-top:14px">Get ready…</p></div></div>`;
+  if(g.phase==='over') return `<div class="stage"><div class="panel center">${head}<div class="big pop">⏱</div><h2>Time!</h2><p class="mono" style="margin-top:10px">Counting up the scores…</p></div></div>`;
+  const m = guest ? g.mine : (me>=0 ? {targets:g.targets[me], hits:g.hits[me], pts:g.pts[me]} : null);
+  if(!m) return `<div class="stage"><div class="panel center">${head}<h2>Game in progress…</h2></div></div>`;
+  const el = guest ? g.el : (Date.now()-g.t0)/1000, p = S.players[me>=0?me:0];
+  return `<div class="stage"><div class="panel">${head}<div class="bar"><i style="animation-duration:${W.T}s;animation-delay:-${Math.max(0,el).toFixed(2)}s"></i></div>
+    <div class="mono" style="margin-bottom:12px">${p.emoji} ${esc(p.name)} · ${m.hits} hit · ${m.pts} pts</div>${arcField(m.targets)}</div></div>`;
+}
+/* reaction rush: every player runs their own five rounds, so nobody waits */
+function reactBegin(p){
+  const g = S.g, r = g.pr[p], live = () => S.g===g && g.pr[p]===r;
+  g.ph[p] = 'wait'; g.early[p] = false; g.ms[p] = 0; g.pts[p] = 0;
+  later(()=>{
+    if(!live() || g.ph[p]!=='wait') return;
+    g.ph[p] = 'go';
+    if(S.players[p].bot){ const d = 250+Math.random()*350; later(()=>{ if(live() && g.ph[p]==='go') reactResult(p, Math.round(d)); }, d); }
+    later(()=>{ if(live() && g.ph[p]==='go') reactResult(p, 3000); }, 3000);
+    render();
+  }, 1500+Math.random()*2800);
+}
+function reactResult(p, ms, early){
+  const g = S.g; if(!g || !g.psim || S.screen!=='game' || (g.ph[p]!=='wait' && g.ph[p]!=='go')) return;
+  g.early[p] = !!early; g.ms[p] = early ? 0 : ms; g.pts[p] = early ? 0 : Math.max(0, 1000-ms);
+  S.players[p].score += g.pts[p]; g.ph[p] = 'result';
+  const r = g.pr[p]; later(()=>{ if(S.g===g && g.pr[p]===r && g.ph[p]==='result') reactAgain(p); }, 1800);
+  render();
+}
+function reactAgain(p){
+  const g = S.g;
+  if(++g.pr[p]>5){ g.ph[p] = 'done'; if(g.ph.every(x=>x==='done')) return finish(); return render(); }
+  reactBegin(p); render();
+}
+/* ms is measured on the tapper's own device (so lag doesn't count against guests); -1 means they tapped before green */
+function rtap(ms){ const i = simIdx(); if(i>=0) rtapFor(i, +ms); }
+function rtapFor(p, ms){
+  const g = S.g; if(!g || !g.psim || S.screen!=='game' || p<0 || (g.ph[p]!=='wait' && g.ph[p]!=='go')) return;
+  if(g.ph[p]==='wait' || !(ms>=0)) return reactResult(p, 0, true);
+  reactResult(p, Math.min(2999, Math.max(80, Math.round(ms))));
+}
+function rtapUI(){
+  const g = S.g, me = simIdx(), ph = S.role==='guest' ? (g.mine && g.mine.ph) : g.ph[me];
+  rtap(ph==='go' && S.rt0 ? Math.round(performance.now()-S.rt0) : -1);
+}
+function reactSim(){
+  const g = S.g, guest = S.role==='guest', me = simIdx(), n = S.players.length;
+  const m = guest ? g.mine : (me>=0 ? {ph:g.ph[me], r:g.pr[me], ms:g.ms[me], pts:g.pts[me], early:g.early[me]} : null);
+  const dn = guest ? g.dn : g.ph.map(x=>x==='done'), done = dn.filter(Boolean).length, head = scoreBar(-1);
+  if(!m || m.ph==='done'){
+    const r = S.players.map((p,i)=>({p,i})).sort((a,b)=>b.p.score-a.p.score);
+    return `<div class="stage"><div class="panel center"><div class="mono">${GAMES.react.name} · You're done</div><div class="big pop">🏁</div>
+      <h2>Waiting for the others…</h2><p class="mono" style="margin:8px 0 4px">${done} / ${n} finished</p>
+      <div class="rank" style="text-align:left">${r.map(({p,i},k)=>`<div class="pl"><span class="mono">${k+1}</span><span class="av">${p.emoji}</span><span style="flex:1">${esc(p.name)}${dn[i]?'':' <span class="mono">racing…</span>'}</span><b style="color:var(--lime);font-family:'JetBrains Mono'">${p.score}</b></div>`).join('')}</div></div></div>`;
+  }
+  if(m.ph==='go' && S.rk!==m.r+':go'){ S.rk = m.r+':go'; S.rt0 = performance.now(); }
+  const hdr = `<div class="mono">Round ${m.r} / 5 · ${done} / ${n} finished</div>`;
+  if(m.ph==='wait') return `<div class="stage"><div class="panel">${head}${hdr}<div class="reactpad wait" onpointerdown="rtapUI()">Wait for it…</div></div></div>`;
+  if(m.ph==='go') return `<div class="stage"><div class="panel">${head}${hdr}<div class="reactpad go" onpointerdown="rtapUI()">TAP!</div></div></div>`;
+  return `<div class="stage"><div class="panel center">${head}${hdr}<div class="big pop">${m.early?'🙈':m.ms>=3000?'🐌':'⚡'}</div>
+    <h2>${m.early?'Too early! 0 points':m.ms>=3000?'Too slow! 0 points':`${m.ms} ms · +${m.pts}`}</h2><p class="mono" style="margin-top:12px">${m.r>=5?'Finishing up…':'Next round starting…'}</p></div></div>`;
+}
+
+/* ---------- math blitz (reuses the trivia engine) ---------- */
+function mathQ(){
+  const t = Math.floor(Math.random()*3), n = (lo,hi)=>lo+Math.floor(Math.random()*(hi-lo+1));
+  let a, b, ans, txt;
+  if(t===0){ a=n(10,49); b=n(10,49); ans=a+b; txt=a+' + '+b; }
+  else if(t===1){ a=n(40,99); b=n(10,39); ans=a-b; txt=a+' − '+b; }
+  else { a=n(3,12); b=n(3,12); ans=a*b; txt=a+' × '+b; }
+  const opts = new Set([ans]);
+  while(opts.size<4){ const d = ans+Math.floor(Math.random()*13)-6; if(d>0) opts.add(d); }
+  const arr = shuffle([...opts]).map(String);
+  return [txt+' = ?', arr, arr.indexOf(String(ans))];
+}
+
+/* ---------- tic-tac-toe ---------- */
+const LINES = [[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];
+function ttt(){
+  const g = S.g, p = S.players[g.turn], over = g.phase==='result';
+  const msg = over ? (g.win===-1 ? 'Draw!' : `${esc(S.players[g.win].name)} wins the round!`) : `${p.emoji} <b>${esc(p.name)}</b> (${g.turn?'⭕':'❌'})'s turn${p.bot?' …':''}`;
+  return `<div class="stage"><div class="panel center">${scoreBar(over?-1:g.turn)}<div class="mono">Round ${g.round} / 3</div><p style="margin:10px 0">${msg}</p>
+    <div class="ttt">${g.b.map((c,i)=>`<button ${c||over||p.bot||!mine(p)?'disabled':''} onclick="tttMove(${i})">${c}</button>`).join('')}</div>
+    ${over?`<button class="btn" onclick="tttAdvance()">${g.round>=3?'See results →':'Next round →'}</button>`:''}</div></div>`;
+}
+function tttMove(i){
+  const g = S.g; i = +i;
+  if(S.screen!=='game' || S.game!=='ttt' || g.phase!=='play' || !(i>=0 && i<9) || g.b[i]) return;
+  g.b[i] = g.turn ? '⭕' : '❌';
+  if(LINES.some(l=>l.includes(i) && l.every(j=>g.b[j]===g.b[i]))){ g.win=g.turn; S.players[g.turn].score++; g.phase='result'; }
+  else if(g.b.every(c=>c)){ g.win=-1; g.phase='result'; }
+  else g.turn = 1-g.turn;
+  render(); afterRender();
+}
+function tttAdvance(){
+  const g = S.g; if(S.screen!=='game' || S.game!=='ttt' || g.phase!=='result') return; clearAll();
+  if(g.round>=3) return finish();
+  g.round++; g.b = Array(9).fill(''); g.win = null; g.phase = 'play'; g.turn = (g.round-1)%2; render(); afterRender();
+}
+function tttBot(g){
+  const me = g.turn?'⭕':'❌', op = g.turn?'❌':'⭕', e = g.b.map((c,i)=>c?-1:i).filter(i=>i>=0);
+  const find = s => e.find(i=>LINES.some(l=>l.includes(i) && l.every(j=>j===i || g.b[j]===s)));
+  const smart = find(me) ?? find(op) ?? (e.includes(4) ? 4 : rnd(e));
+  tttMove(Math.random()<.8 ? smart : rnd(e));
+}
+function tttNext(){
+  const g = S.g, p = S.players[g.turn];
+  if(g.phase==='play' && p.bot) later(()=>{ if(S.g===g && g.phase==='play') tttBot(g); }, 800);
+  if(g.phase==='result' && S.players.every(x=>x.bot)) later(tttAdvance, 1200);
+}
+
+/* ---------- privacy: each player only sees what they are allowed to ---------- */
+const mine = p => !multi() || (S.role==='guest' ? p.remote===ME : (!p.remote && !p.bot));
+const waitView = (head, p, msg) => `<div class="stage"><div class="panel center">${head}<div class="big">${p.emoji}</div><h2>${esc(p.name)} ${msg}</h2>
+  <p class="mono" style="margin-top:12px">Other players' moves stay private</p></div></div>`;
+function wv(g){
+  if(g.view) return g.view;
+  const [w,hint] = g.words[g.i], done = [...w].every(c=>g.guessed.includes(c)), dead = g.wrong>=MAXWRONG;
+  return {hint, n:g.words.length, done, dead, shown:[...w].map(c=>done||dead||g.guessed.includes(c)?c:''), hits:g.guessed.filter(c=>w.includes(c))};
+}
+/* What the host sends to ONE guest: no peer ids, no hidden answers, no other player's question. */
+function viewFor(id){
+  const pl = S.players.map(p=>({name:p.name, emoji:p.emoji, bot:!!p.bot, score:p.score||0, remote:p.remote ? (p.remote===id ? id : true) : undefined}));
+  let g = null;
+  if(S.g){
+    const cur = S.players[S.g.turn], my = !!cur && cur.remote===id;
+    g = Object.assign({}, S.g);
+    if(g.sim){
+      const me = S.players.findIndex(p=>p.remote===id), q = me>=0 && g.qs[g.pi[me]];
+      g.cur = q && g.ph[me]!=='done' ? [q[0], q[1], g.ph[me]==='reveal' ? q[2] : -1] : null;
+      g.mine = me>=0 ? {ph:g.ph[me], i:g.pi[me], last:g.last[me]||null, el:(Date.now()-(g.t0[me]||Date.now()))/1000} : null;
+      delete g.qs; delete g.last; delete g.t0;
+    } else if(g.psim){
+      const me = S.players.findIndex(p=>p.remote===id);
+      if(S.game==='react'){
+        g.dn = g.ph.map(x=>x==='done');
+        g.mine = me>=0 ? {ph:g.ph[me], r:g.pr[me], ms:g.ms[me], pts:g.pts[me], early:g.early[me]} : null;
+        delete g.ph; delete g.pr; delete g.ms; delete g.pts; delete g.early; delete g.tg;
+      } else {
+        g.el = g.t0 ? (Date.now()-g.t0)/1000 : 0;
+        g.mine = me>=0 ? {targets:g.targets[me], hits:g.hits[me], pts:g.pts[me]} : null;
+        delete g.targets; delete g.hits; delete g.pts;
+      }
+    } else if(g.qs){ const q = g.qs[g.turn] && g.qs[g.turn][g.i]; g.cur = my && q ? [q[0], q[1], g.phase==='reveal' ? q[2] : -1] : null; delete g.qs; if(!my) g.last = null; }
+    if(g.words){ g.view = S.g.words[S.g.i] ? wv(S.g) : null; delete g.words; }
+    if(g.cards){ g.cards = g.cards.map(c=>({e:(c.up||c.done)?c.e:'', up:c.up, done:c.done})); delete g.seen; }
+    if(g.picks && g.phase!=='reveal') g.picks = [null,null];
+    if(g.targets && !my) g.targets = [];
+  }
+  return {screen:S.screen, game:S.game, players:pl, g, mode:S.mode, board:S.board||[]};
+}
+
+/* ---------- nickname + leaderboards ---------- */
+function myName(){ try{ return localStorage.getItem('rivalry-name')||''; }catch(e){ return ''; } }
+function setName(v){ try{ localStorage.setItem('rivalry-name', String(v).slice(0,14)); }catch(e){} }
+function lbData(){ try{ return JSON.parse(localStorage.getItem('rivalry-lb'))||{}; }catch(e){ return {}; } }
+function lbAdd(game, name, score, won){
+  const d = lbData(), k = 'n:'+name;
+  d.scores = d.scores||{}; const L = d.scores[game] = d.scores[game]||[];
+  if(score>0){ L.push({n:name, s:score, t:Date.now()}); L.sort((a,b)=>b.s-a.s); L.splice(10); }
+  d.wins = d.wins||{}; d.played = d.played||{};
+  d.played[k] = (d.played[k]||0)+1; if(won) d.wins[k] = (d.wins[k]||0)+1;
+  try{ localStorage.setItem('rivalry-lb', JSON.stringify(d)); }catch(e){}
+}
+function lbClear(){ if(confirm('Clear the leaderboard on this device?')){ try{ localStorage.removeItem('rivalry-lb'); }catch(e){} render(); } }
+/* Room leaderboard (this session) + all-time leaderboard (this device). Host/one-screen records everyone. */
+function bank(){
+  const g = S.g; if(!g || g.banked) return; g.banked = true;
+  const top = Math.max(...S.players.map(p=>p.score)), sole = S.players.filter(p=>p.score===top).length===1 && top>0;
+  const b = S.board = S.board||[];
+  S.players.forEach(p=>{
+    let e = b.find(x=>x.name===p.name);
+    if(!e){ e = {name:p.name, emoji:p.emoji, pts:0, wins:0, games:0, bot:!!p.bot}; b.push(e); }
+    e.emoji = p.emoji; e.pts += p.score; e.games++; if(sole && p.score===top) e.wins++;
+  });
+  S.players.filter(p=>!p.bot).forEach(p=>lbAdd(S.game, p.name, p.score, sole && p.score===top));
+}
+function recordMine(){
+  const top = Math.max(...S.players.map(p=>p.score)), sole = S.players.filter(p=>p.score===top).length===1 && top>0;
+  S.players.filter(p=>!p.bot).forEach(p=>lbAdd(S.game, p.name, p.score, sole && p.score===top));
+}
+function boardHTML(){
+  const r = [...(S.board||[])].sort((a,b)=>b.pts-a.pts || b.wins-a.wins); if(!r.length) return '';
+  return `<div class="panel" style="margin-top:18px"><div class="mono">${S.mode==='online'?'Room '+esc(S.room):'Same crew'} · Leaderboard</div>
+    <div class="rank">${r.map((p,i)=>`<div class="pl"><span class="mono">${i+1}</span><span class="av">${p.emoji}</span><span style="flex:1">${esc(p.name)}${p.bot?' <span class="mono">bot</span>':''}</span><span class="mono">${p.wins} win${p.wins===1?'':'s'} · ${p.games} game${p.games===1?'':'s'}</span><b style="color:var(--lime);font-family:'JetBrains Mono'">${p.pts}</b></div>`).join('')}</div></div>`;
+}
+function lb(){
+  const d = lbData(), tab = S.lbTab || 'wins', row = (i,n,main,sub)=>`<div class="pl"><span class="mono">${i}</span><span style="flex:1">${esc(n)}</span><span class="mono">${esc(sub)}</span><b style="color:var(--lime);font-family:'JetBrains Mono'">${esc(main)}</b></div>`;
+  const tabs = [['wins','🏆 Most wins'], ...Object.entries(GAMES).map(([k,g])=>[k, g.art+' '+g.name])];
+  let rows;
+  if(tab==='wins'){
+    const r = Object.keys(d.played||{}).map(k=>({n:k.slice(2), w:(d.wins||{})[k]||0, p:d.played[k]})).sort((a,b)=>b.w-a.w || b.p-a.p).slice(0,15);
+    rows = r.map((x,i)=>row(i+1, x.n, x.w+(x.w===1?' win':' wins'), x.p+' played'));
+  } else {
+    const r = ((d.scores||{})[tab])||[];
+    rows = r.map((x,i)=>row(i+1, x.n, String(x.s), new Date(x.t).toLocaleDateString()));
+  }
+  return `<div class="stage" style="max-width:820px"><div class="mono">Hall of fame</div><h1 style="font-size:clamp(40px,7vw,72px)">Leaderboard.</h1>
+    <p style="color:var(--mute);margin-bottom:18px">Best scores and wins from games played on this device.</p>
+    <div class="score" style="margin-bottom:14px">${tabs.map(([k,t])=>`<button class="pill" style="${k===tab?'border-color:var(--lime);color:var(--lime)':''}" onclick="S.lbTab='${k}';render()">${t}</button>`).join('')}</div>
+    <div class="panel"><div class="rank" style="margin:0">${rows.length ? rows.join('') : '<p class="mono">Nothing here yet. Play a game to claim the top spot.</p>'}</div></div>
+    <div class="row" style="margin-top:22px"><button class="btn" onclick="go('home')">Let's play →</button><button class="btn ghost" onclick="lbClear()">Clear</button></div></div>`;
+}
+
+/* ---------- results ---------- */
+function finish(){ clearAll(); bank(); S.screen='results'; render(); confetti(); }
+function results(){
+  const r = [...S.players].sort((a,b)=>b.score-a.score), top = r[0].score, tie = r.filter(p=>p.score===top).length>1;
+  return `<div class="stage"><div class="panel center">
+    <div class="mono">${GAMES[S.game].name} · Final</div>
+    <div class="big pop">${tie?'🤝':'👑'}</div>
+    <h2 style="font-size:34px">${tie?"It's a tie. Rematch?":esc(r[0].name)+' wins!'}</h2>
+    <p style="color:var(--mute);margin-top:6px">${tie?'Friendships: still intact (barely).':'Bad losers, assemble.'}</p>
+    <div class="rank" style="text-align:left">${r.map((p,i)=>`<div class="pl"><span class="mono">${i+1}</span><span class="av">${p.emoji}</span><span style="flex:1">${esc(p.name)}</span><b style="color:var(--lime);font-family:'JetBrains Mono'">${p.score}</b></div>`).join('')}</div>
+    <div class="row" style="justify-content:center;flex-wrap:wrap"><button class="btn" onclick="startGame()">One more round ↻</button><button class="btn ghost" onclick="go('lobby')">Change players</button><button class="btn ghost" onclick="shareResult()">Share result ↗</button><button class="btn ghost" onclick="go('home')">Leave room</button></div>
+  </div>
+  ${boardHTML()}
+  <div class="sec" style="margin-top:36px"><div><div class="mono">${S.mode==='online'?'Room '+S.room:'Same crew'} · Keep it going</div><h2 style="font-size:28px">Play something else.</h2></div></div>
+  <div class="cards">${Object.entries(GAMES).filter(([k])=>k!==S.game).map(([k,g])=>{
+    const tooMany = S.players.filter(p=>!p.bot).length>g.max;
+    return `<button class="card g-${k}" ${tooMany?'disabled style="opacity:.4;cursor:not-allowed"':''} onclick="nextGame('${k}')">
+      <div class="art" style="height:90px;font-size:48px"><span>${g.art}</span></div>
+      <div class="body" style="padding:14px"><h3 style="font-size:18px;margin:0 0 4px">${g.name}</h3><div class="mono">${tooMany?'Max '+g.max+' players':g.players+' · '+g.time}</div></div></button>`;}).join('')}</div></div>`;
+}
+function nextGame(k){
+  const humans = S.players.filter(p=>!p.bot).length;
+  if(humans>GAMES[k].max) return toast(GAMES[k].name+' fits '+GAMES[k].max+' players max');
+  clearAll(); S.game = k;
+  while(S.players.length>GAMES[k].max){ const bi = S.players.map(p=>p.bot).lastIndexOf(true); if(bi<0) break; S.players.splice(bi,1); }
+  while(S.players.length<GAMES[k].min) S.players.push({name:BOTS.find(b=>!S.players.some(p=>p.name===b))||'Bot',emoji:EMOJI[S.players.length%8],bot:true});
+  startGame();
+}
+function confetti(){
+  for(let i=0;i<40;i++){
+    const d = document.createElement('div');
+    d.style.cssText = `position:fixed;top:-10px;left:${Math.random()*100}vw;width:9px;height:14px;background:${rnd(['#b8f34a','#ffd84a','#ff7aa8','#7ad7ff'])};z-index:9;pointer-events:none;transition:transform ${1.6+Math.random()*1.4}s ease-in,opacity 2.8s;`;
+    document.body.append(d);
+    requestAnimationFrame(()=>{ d.style.transform = `translate(${(Math.random()-.5)*200}px,${innerHeight+40}px) rotate(${Math.random()*720}deg)`; d.style.opacity=0; });
+    setTimeout(()=>d.remove(),3200);
+  }
+}
+
+function render(){
+  const a = document.activeElement, keep = a && a.id==='lobbyname' ? {v:a.value, s:a.selectionStart, e:a.selectionEnd} : null;
+  $('#view').innerHTML = {home,how,join,lobby,game,results,lb}[S.screen]();
+  document.body.classList.toggle('in-app', S.screen!=='home');
+  { const cur = {home:'nav-play',how:'nav-how',lb:'nav-lb'}[S.screen]; ['nav-play','nav-how','nav-lb'].forEach(id=>{ const e=document.getElementById(id); if(e){ e.classList.toggle('on',id===cur); if(id===cur) e.setAttribute('aria-current','page'); else e.removeAttribute('aria-current'); } }); }
+  if(keep){ const n = $('#lobbyname'); if(n){ n.value = keep.v; n.focus(); try{ n.setSelectionRange(keep.s, keep.e); }catch(e){} } }
+  broadcast();
+}
+/* ---------- online rooms (WebRTC via PeerJS) ---------- */
+const ACTS = {answer:1,rpsPick:1,guess:1,reactStart:1,reactTap:1,flip:1,triviaAdvance:0,rpsAdvance:0,wordAdvance:0,reactAdvance:0,startGame:0,nextGame:0,addBot:0,shot:1,shootStart:1,shootAdvance:0,tttMove:1,tttAdvance:0,rtap:1};
+const ORIG = {};
+Object.keys(ACTS).concat('go').forEach(name=>{
+  ORIG[name] = window[name];
+  window[name] = function(...a){
+    if(S.role==='guest'){
+      if(name==='go' && a[0]==='home'){ send({t:'leave'}); dropPeer(); S.role=null; S.room=''; return ORIG.go('home'); }
+      if(name==='go' && a[0]!=='lobby') return ORIG.go(...a);
+      return send({t:'act',fn:name,args:a});
+    }
+    if(S.role==='host'){
+      if(name==='go' && a[0]==='home'){ send({t:'closed'}); dropPeer(); S.role=null; }
+      else if(ACTS[name] && S.screen==='game' && S.g && !S.g.sim && !S.g.psim){ const p=S.players[S.g.turn]; if(p && p.remote) return; }
+    }
+    return ORIG[name].apply(this,a);
+  };
+});
+function broadcast(){
+  if(S.role!=='host' || !['lobby','game','results'].includes(S.screen)) return;
+  Object.values(CONNS).forEach(c=>{ try{ if(c.open) c.send({t:'state',st:viewFor(c.peer)}); }catch(e){} });
+}
+function openHost(){
+  dropPeer();
+  if(typeof Peer==='undefined'){ toast('Online rooms need a network connection'); return; }
+  const p = new Peer('rivalry-'+S.room, peerOpts()); PEER = p;
+  p.on('error', e=>{
+    if(PEER!==p) return;
+    if(e.type==='unavailable-id'){ S.room = newCode(); render(); openHost(); }
+    else if(['network','server-error','socket-error','socket-closed'].includes(e.type)){ try{ p.disconnected && p.reconnect(); }catch(x){} }
+    else toast('Room is offline. Check your connection.');
+  });
+  /* If the signalling socket drops, the room code stops resolving ("room not found"), so re-register it. */
+  p.on('disconnected', ()=>{ if(PEER===p && !p.destroyed) try{ p.reconnect(); }catch(e){} });
+  p.on('connection', conn=>{
+    conn.on('open', ()=>{ CONNS[conn.peer] = conn; });
+    conn.on('data', m=>{ if(m && typeof m==='object'){ m.from = conn.peer; hostMsg(m); } });
+    conn.on('close', ()=>{ delete CONNS[conn.peer]; dropRemote(conn.peer); });
+  });
+}
+function dropRemote(id){
+  if(S.role!=='host') return;
+  const i = S.players.findIndex(p=>p.remote===id); if(i<0) return;
+  if(S.screen==='game'){ const p=S.players[i]; p.remote=undefined; p.bot=true; p.name+=' (bot)'; render(); afterRender(); }
+  else { S.players.splice(i,1); render(); }
+  /* Everyone else left: close the room and send the last person home. */
+  if(S.hadGuests && S.players.filter(p=>!p.bot).length<=1){
+    send({t:'closed'}); dropPeer(); S.role=null; S.hadGuests=false; S.room='';
+    toast('Everyone else left the room'); ORIG.go('home');
+  }
+}
+function hostMsg(m){
+  if(S.role!=='host') return;
+  if(m.t==='join'){
+    const busy = S.screen!=='lobby' && S.screen!=='results';
+    if(busy||S.players.filter(p=>!p.bot).length>=GAMES[S.game].max) return send({t:'denied',to:m.from,why:busy?'That game is already running.':'That room is full.'});
+    if(S.players.some(p=>p.remote===m.from)) return;
+    const bi = S.players.findIndex(p=>p.bot); if(bi>-1) S.players.splice(bi,1);
+    const n = S.players.filter(p=>p.remote).length+1;
+    let nm = String(m.name||'').replace(/\s+/g,' ').trim().slice(0,14) || ('Guest '+n), base = nm.slice(0,11), k = 2;
+    while(S.players.some(p=>p.name===nm)) nm = base+' '+(k++);
+    S.players.push({name:nm,emoji:EMOJI[S.players.length%8],bot:false,remote:m.from});
+    if(S.players[0].name==='You') S.players[0].name='Host';
+    S.hadGuests = true;
+    send({t:'welcome',to:m.from}); render(); toast('A friend joined');
+  } else if(m.t==='rename'){
+    const me = S.players.find(p=>p.remote===m.from);
+    if(!me || (S.screen!=='lobby' && S.screen!=='results')) return;
+    let nm = String(m.name||'').replace(/\s+/g,' ').trim().slice(0,14); if(!nm) return;
+    const base = nm.slice(0,11); let k = 2;
+    while(S.players.some(p=>p!==me && p.name===nm)) nm = base+' '+(k++);
+    me.name = nm; render();
+  } else if(m.t==='leave'){ dropRemote(m.from); }
+  else if(m.t==='act' && Array.isArray(m.args) && m.args.length<=2 && m.args.every(x=>['string','number'].includes(typeof x)) && (m.fn in ACTS || (m.fn==='go' && m.args[0]==='lobby'))){
+    if(S.screen==='game' && S.g && S.g.sim && (m.fn==='answer'||m.fn==='triviaAdvance')){
+      const i = S.players.findIndex(p=>p.remote===m.from); if(i<0) return;
+      if(m.fn==='answer'){ const k = +m.args[0]; if(k>=0 && k<=3) simAnswer(i,k); } else simAdvance(i);
+      return;
+    }
+    if(S.screen==='game' && S.g && S.g.psim){
+      const i = S.players.findIndex(p=>p.remote===m.from); if(i<0) return;
+      if(m.fn==='shot') shotFor(i, m.args[0]); else if(m.fn==='rtap') rtapFor(i, +m.args[0]);
+      return;
+    }
+    if(ACTS[m.fn] && S.screen==='game' && S.g){ const p=S.players[S.g.turn]; if(!p||p.remote!==m.from) return; }
+    if(m.fn==='guess' && !/^[a-z]$/.test(m.args[0])) return;
+    if(m.fn==='nextGame' && !GAMES[m.args[0]]) return;
+    ORIG[m.fn](...m.args);
+  }
+}
+addEventListener('visibilitychange',()=>{ if(document.visibilityState==='visible' && S.role==='host' && PEER && PEER.disconnected && !PEER.destroyed) try{ PEER.reconnect(); }catch(e){} });
+addEventListener('pagehide',e=>{ if(e.persisted) return; if(S.role==='guest') send({t:'leave'}); if(S.role==='host') send({t:'closed'}); dropPeer(); });
+
+{ const g = new URLSearchParams(location.search).get('game'); if(g && GAMES[g]) S.game = g; }
+if('serviceWorker' in navigator) addEventListener('load',()=>{ navigator.serviceWorker.register('/sw.js').catch(()=>{}); });
+render();
+function inviteCode(){
+  const q = new URLSearchParams(location.search).get('room') || location.hash.slice(1);
+  return /^[A-Za-z]{4}$/.test(q||'') ? q.toUpperCase() : null;
+}
+function joinFromLink(){
+  const c = inviteCode(); if(!c || S.role) return;
+  go('join'); $('#joincode').value = c; S.focusName = true; doJoin();
+}
+addEventListener('hashchange', joinFromLink);
+joinFromLink();
+</script>
+</body>
+</html>
